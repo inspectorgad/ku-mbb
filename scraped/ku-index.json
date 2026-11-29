@@ -10269,6 +10269,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652616": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Houston",
+    "seo": "houston",
+    "score": 95,
+    "winner": true,
+    "rank": 1,
+    "inConference": true
+   },
+   "away": {
+    "name": "Queens (NC)",
+    "seo": "queens-nc",
+    "score": 60,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652691": {
    "date": "2026-11-14",
    "season": "2026",
@@ -10482,6 +10504,28 @@
     "name": "LSU New Orleans ",
     "seo": "new-orleans",
     "score": 41,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653003": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Oklahoma St.",
+    "seo": "oklahoma-st",
+    "score": 85,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Tennessee St.",
+    "seo": "tennessee-st",
+    "score": 71,
     "winner": false,
     "rank": null,
     "inConference": false
