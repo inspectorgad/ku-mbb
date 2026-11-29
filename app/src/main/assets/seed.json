@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-11-28T09:26:41Z",
+ "generatedAt": "2026-11-29T23:20:35Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -22331,7 +22331,7 @@
    "seo": "houston",
    "confW": 0,
    "confL": 0,
-   "overallW": 7,
+   "overallW": 8,
    "overallL": 0,
    "nationalRank": 1
   },
@@ -22387,18 +22387,18 @@
   },
   {
    "season": "2026-27",
-   "team": "Arizona St.",
-   "seo": "arizona-st",
+   "team": "Oklahoma St.",
+   "seo": "oklahoma-st",
    "confW": 0,
    "confL": 0,
-   "overallW": 5,
+   "overallW": 6,
    "overallL": 2,
    "nationalRank": null
   },
   {
    "season": "2026-27",
-   "team": "Oklahoma St.",
-   "seo": "oklahoma-st",
+   "team": "Arizona St.",
+   "seo": "arizona-st",
    "confW": 0,
    "confL": 0,
    "overallW": 5,
@@ -25132,15 +25132,6 @@
     "rating": 0.9765
    },
    {
-    "team": "Arizona St.",
-    "key": "ariz st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.372,
-    "rating": 0.6343
-   },
-   {
     "team": "Oklahoma St.",
     "key": "okla st",
     "confW": 0,
@@ -25148,6 +25139,15 @@
     "remaining": 17,
     "pVsAverage": 0.343,
     "rating": 0.5773
+   },
+   {
+    "team": "Arizona St.",
+    "key": "ariz st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.372,
+    "rating": 0.6343
    },
    {
     "team": "West Virginia",
