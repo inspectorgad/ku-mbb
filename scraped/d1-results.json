@@ -20438,6 +20438,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6654068": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Grand Canyon",
+    "seo": "grand-canyon",
+    "score": 91,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "UIW",
+    "seo": "uiw",
+    "score": 71,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6654089": {
    "date": "2026-11-02",
    "season": "2026",
