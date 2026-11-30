@@ -194,7 +194,8 @@
   "2026-11-26": true,
   "2026-11-27": true,
   "2026-11-28": true,
-  "2026-11-29": true
+  "2026-11-29": true,
+  "2026-11-30": true
  },
  "games": {
   "6648874": {
@@ -9899,6 +9900,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651953": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Fresno St.",
+    "seo": "fresno-st",
+    "score": 81,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "South Dakota St.",
+    "seo": "south-dakota-st",
+    "score": 79,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651986": {
    "date": "2026-11-28",
    "season": "2026",
@@ -13287,6 +13310,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652706": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Washington",
+    "seo": "washington",
+    "score": 68,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Norfolk St.",
+    "seo": "norfolk-st",
+    "score": 59,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652713": {
    "date": "2026-11-03",
    "season": "2026",
@@ -14739,6 +14784,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652925": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "LSU New Orleans ",
+    "seo": "new-orleans",
+    "score": 86,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "FGCU",
+    "seo": "fgcu",
+    "score": 95,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652931": {
    "date": "2026-11-26",
    "season": "2026",
@@ -15128,6 +15195,28 @@
     "name": "Drake",
     "seo": "drake",
     "score": 82,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653007": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Drake",
+    "seo": "drake",
+    "score": 47,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "North Texas",
+    "seo": "north-texas",
+    "score": 62,
     "winner": true,
     "rank": null,
     "inConference": false
@@ -17203,6 +17292,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653494": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Texas Southern",
+    "seo": "texas-southern",
+    "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Tarleton St.",
+    "seo": "tarleton-st",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653512": {
    "date": "2026-11-02",
    "season": "2026",
@@ -18164,6 +18275,28 @@
     "name": "Alabama St.",
     "seo": "alabama-st",
     "score": 68,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653667": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Alabama St.",
+    "seo": "alabama-st",
+    "score": 72,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Ark.-Monticello",
+    "seo": "ark-monticello",
+    "score": 60,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -22058,6 +22191,28 @@
     "name": "Lipscomb",
     "seo": "lipscomb",
     "score": 66,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6654378": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Ohio St.",
+    "seo": "ohio-st",
+    "score": 93,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Lipscomb",
+    "seo": "lipscomb",
+    "score": 71,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -27317,6 +27472,28 @@
     "seo": "texas-st",
     "score": 78,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655323": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Texas St.",
+    "seo": "texas-st",
+    "score": 82,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Nicholls",
+    "seo": "nicholls-st",
+    "score": 61,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -33058,6 +33235,28 @@
     "name": "Samford",
     "seo": "samford",
     "score": 79,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6660558": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Samford",
+    "seo": "samford",
+    "score": 108,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Point U.",
+    "seo": "point-u",
+    "score": 63,
     "winner": false,
     "rank": null,
     "inConference": false
