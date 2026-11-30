@@ -30778,6 +30778,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655925": {
+   "date": "2026-11-30",
+   "season": "2026",
+   "home": {
+    "name": "A&M-Corpus Christi",
+    "seo": "am-corpus-chris",
+    "score": 79,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "S'western Adventist",
+    "seo": "southwest-adventist",
+    "score": 36,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655936": {
    "date": "2026-11-04",
    "season": "2026",
@@ -36097,6 +36119,28 @@
     "score": 76,
     "winner": true,
     "rank": 7,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6679624": {
+   "date": "2026-11-27",
+   "season": "2026",
+   "home": {
+    "name": "South Alabama",
+    "seo": "south-ala",
+    "score": 61,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Fresno St.",
+    "seo": "fresno-st",
+    "score": 81,
+    "winner": true,
+    "rank": null,
     "inConference": false
    },
    "conferenceGame": false,
