@@ -2,6 +2,7 @@
 Skip to main content
 Pause All Rotators
 University of Kansas Athletics
+Skip Ad
 Skip Scoreboard
 Scoreboard
 Coming Up
@@ -118,11 +119,11 @@ Lawrence, Kan.
 
 0
 Days
-20
+17
 Hours
-47
+4
 Minutes
-36
+22
 Seconds
 Add To Calendar
 Text Only
