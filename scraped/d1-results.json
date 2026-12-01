@@ -20857,6 +20857,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6654128": {
+   "date": "2026-12-01",
+   "season": "2026",
+   "home": {
+    "name": "West Ga.",
+    "seo": "west-ga",
+    "score": 84,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Southern Ind.",
+    "seo": "southern-ind",
+    "score": 68,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6654134": {
    "date": "2026-11-06",
    "season": "2026",
