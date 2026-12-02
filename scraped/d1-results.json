@@ -196,7 +196,8 @@
   "2026-11-28": true,
   "2026-11-29": true,
   "2026-11-30": true,
-  "2026-12-01": true
+  "2026-12-01": true,
+  "2026-12-02": true
  },
  "games": {
   "6648874": {
@@ -24135,6 +24136,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6654748": {
+   "date": "2026-12-01",
+   "season": "2026",
+   "home": {
+    "name": "Southern U.",
+    "seo": "southern-u",
+    "score": 109,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Champion Chris.",
+    "seo": "champion-bapt",
+    "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6654767": {
    "date": "2026-11-07",
    "season": "2026",
@@ -30223,6 +30246,28 @@
     "seo": "nc-at",
     "score": 62,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655748": {
+   "date": "2026-12-01",
+   "season": "2026",
+   "home": {
+    "name": "N.C. A&T",
+    "seo": "nc-at",
+    "score": 90,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Washington Adventist",
+    "seo": "washington-adventist",
+    "score": 67,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -36470,6 +36515,28 @@
     "name": "Fresno St.",
     "seo": "fresno-st",
     "score": 81,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6679625": {
+   "date": "2026-11-28",
+   "season": "2026",
+   "home": {
+    "name": "South Dakota St.",
+    "seo": "south-dakota-st",
+    "score": 72,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "South Alabama",
+    "seo": "south-ala",
+    "score": 82,
     "winner": true,
     "rank": null,
     "inConference": false
