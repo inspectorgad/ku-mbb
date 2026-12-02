@@ -1,20 +1,6 @@
-×
-CougsID
-Unlock exclusive content and digital experiences across BYUCougars.com and the BYU Cougars mobile app
-Sign In
 SKIP TO MAIN CONTENT
 Sport
 Men's Basketball
-TUE, MAR 3
-/
-FINAL
-BYU Cougars
-68
-Cincinnati
-90
-Away
-Men's Basketball
-Links
 SAT, MAR 7
 /
 FINAL
@@ -157,9 +143,11 @@ Men's Basketball
 Links
 WED, NOV 25
 /
-3:30 PM MST
+FINAL
 BYU Cougars
+85
 Providence
+82
 Neutral
 Men's Basketball
 Links
@@ -230,7 +218,7 @@ Links
 SAT, JAN 9
 /
 11:00 AM MST
-No. 11 Kansas
+No. 10 Kansas
 BYU Cougars
 HOME
 Men's Basketball
@@ -239,7 +227,7 @@ TUE, JAN 12
 /
 9:00 PM MST
 BYU Cougars
-No. 12 Arizona
+No. 6 Arizona
 Away
 Men's Basketball
 Links
@@ -275,6 +263,14 @@ TCU
 Away
 Men's Basketball
 Links
+SAT, JAN 30
+/
+12:00 PM MST
+BYU Cougars
+No. 1 Houston
+Away
+Men's Basketball
+Links
 Calendar
 Teams
 Tickets
@@ -284,9 +280,10 @@ Give
 Recruiting
 Shop
 Opens in a new window
-CougsID
 Main Nav Sponsor GIF
 Opens in a new window
+COUGSID
+Sign in
 Open Search
 Men's Basketball
 Schedules
@@ -522,6 +519,8 @@ DIRECTOR OF STRENGTH AND CONDITIONING & SPORTS SCIENCE
 Michael Davie
 Twitter
 Opens in a new window
+COLTON SUSEN
+ASSISTANT STRENGTH & CONDITIONING COACH
 DANIELLE LAFATA, MA, RD, CSSD, CLT
 DIRECTOR OF NUTRITION
 CRAIG MANNING
