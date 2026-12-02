@@ -2,19 +2,12 @@
 Skip to main content
 Pause All Rotators
 University of Kansas Athletics
+Skip Ad
 Skip Scoreboard
 Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Men's Basketball versus UNLV on November 17, 2026 , Win , 102, to, 77
-Final
-Nov 17
-Men's Basketball
-102
-vs UNLV
-77
-Boxscore
 Completed Event: Men's Basketball versus West Virginia on November 18, 2026 , Win , 86, to, 82
 Final
 Nov 18
@@ -50,14 +43,13 @@ vs Villanova
 50
 Story Recap
 Boxscore
-Upcoming Event: Men's Basketball versus Northern Iowa on December 1, 2026 at 7 p.m. CT
-Tue. 12/01/26
--
-7 p.m. CT
+Completed Event: Men's Basketball versus Northern Iowa on December 1, 2026 , Win , 80, to, 57
+Final
+Dec 1
 Men's Basketball
+80
 vs Northern Iowa
-Audio
-Stats
+57
 Upcoming Event: Men's Basketball versus Missouri on December 6, 2026 at 4 p.m. CT
 Sun. 12/06/26
 -
@@ -87,6 +79,14 @@ Tue. 12/22/26
 5 p.m.. CT
 Men's Basketball
 vs Indiana State
+Audio
+Stats
+Upcoming Event: Men's Basketball versus LSU New Orleans on December 29, 2026 at 7 p.m. CT
+Tue. 12/29/26
+-
+7 p.m. CT
+Men's Basketball
+vs LSU New Orleans
 Audio
 Stats
 MENU

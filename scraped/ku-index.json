@@ -455,10 +455,10 @@
   },
   "6652302": {
    "date": "2026-12-01",
-   "final": false,
+   "final": true,
    "home": "Kansas",
    "away": "UNI",
-   "boxscored": false
+   "boxscored": true
   },
   "6655107": {
    "date": "2026-11-02",
@@ -9993,6 +9993,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651903": {
+   "date": "2026-12-01",
+   "season": "2026",
+   "home": {
+    "name": "UCF",
+    "seo": "ucf",
+    "score": 97,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Jacksonville",
+    "seo": "jacksonville",
+    "score": 72,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651939": {
    "date": "2026-11-03",
    "season": "2026",
@@ -10103,6 +10125,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652302": {
+   "date": "2026-12-01",
+   "season": "2026",
+   "home": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 80,
+    "winner": true,
+    "rank": 10,
+    "inConference": true
+   },
+   "away": {
+    "name": "UNI",
+    "seo": "uni",
+    "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652373": {
    "date": "2026-11-14",
    "season": "2026",
@@ -10209,6 +10253,28 @@
     "winner": true,
     "rank": null,
     "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6652463": {
+   "date": "2026-12-01",
+   "season": "2026",
+   "home": {
+    "name": "West Virginia",
+    "seo": "west-virginia",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Mercyhurst",
+    "seo": "mercyhurst",
+    "score": 46,
+    "winner": false,
+    "rank": null,
+    "inConference": false
    },
    "conferenceGame": false,
    "bracket": false
@@ -11262,6 +11328,28 @@
     "name": "Niagara",
     "seo": "niagara",
     "score": 45,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655372": {
+   "date": "2026-12-01",
+   "season": "2026",
+   "home": {
+    "name": "Iowa St.",
+    "seo": "iowa-st",
+    "score": 96,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Alcorn",
+    "seo": "alcorn",
+    "score": 50,
     "winner": false,
     "rank": null,
     "inConference": false

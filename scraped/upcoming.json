@@ -150,8 +150,8 @@
   "time": "19:00",
   "tv": "ESPN+",
   "event": null,
-  "teamScore": null,
-  "opponentScore": null
+  "teamScore": 80,
+  "opponentScore": 57
  },
  {
   "date": "2026-12-06",
