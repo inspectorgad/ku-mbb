@@ -13709,6 +13709,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652570": {
+   "date": "2026-12-02",
+   "season": "2026",
+   "home": {
+    "name": "Southern California",
+    "seo": "southern-california",
+    "score": 77,
+    "winner": true,
+    "rank": 22,
+    "inConference": false
+   },
+   "away": {
+    "name": "Washington",
+    "seo": "washington",
+    "score": 72,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652578": {
    "date": "2026-11-25",
    "season": "2026",
