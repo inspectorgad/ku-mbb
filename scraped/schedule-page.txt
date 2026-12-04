@@ -120,13 +120,13 @@ Kansas City, Mo.
 2
 days
 days
-15
+11
 hrs
 hours
-41
+10
 mins
 minutes
-9
+40
 secs
 seconds
 Add To Calendar
