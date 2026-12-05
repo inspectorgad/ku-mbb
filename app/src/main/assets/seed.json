@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-05T21:29:21Z",
+ "generatedAt": "2026-12-05T23:28:11Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -22989,6 +22989,16 @@
   },
   {
    "season": "2026-27",
+   "team": "BYU",
+   "seo": "byu",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 8,
+   "overallL": 1,
+   "nationalRank": 21
+  },
+  {
+   "season": "2026-27",
    "team": "Cincinnati",
    "seo": "cincinnati",
    "confW": 0,
@@ -23006,16 +23016,6 @@
    "overallW": 8,
    "overallL": 1,
    "nationalRank": 10
-  },
-  {
-   "season": "2026-27",
-   "team": "BYU",
-   "seo": "byu",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 7,
-   "overallL": 1,
-   "nationalRank": 21
   },
   {
    "season": "2026-27",
@@ -23039,18 +23039,18 @@
   },
   {
    "season": "2026-27",
-   "team": "Arizona St.",
-   "seo": "arizona-st",
+   "team": "Oklahoma St.",
+   "seo": "oklahoma-st",
    "confW": 0,
    "confL": 0,
-   "overallW": 7,
+   "overallW": 8,
    "overallL": 2,
    "nationalRank": null
   },
   {
    "season": "2026-27",
-   "team": "Oklahoma St.",
-   "seo": "oklahoma-st",
+   "team": "Arizona St.",
+   "seo": "arizona-st",
    "confW": 0,
    "confL": 0,
    "overallW": 7,
@@ -23113,7 +23113,7 @@
    "seo": "utah",
    "confW": 0,
    "confL": 0,
-   "overallW": 3,
+   "overallW": 4,
    "overallL": 4,
    "nationalRank": null
   },
@@ -25740,15 +25740,6 @@
     "rating": 0.9765
    },
    {
-    "team": "Cincinnati",
-    "key": "cincinnati",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.4626,
-    "rating": 0.8338
-   },
-   {
     "team": "BYU",
     "key": "byu",
     "confW": 0,
@@ -25756,6 +25747,15 @@
     "remaining": 17,
     "pVsAverage": 0.6119,
     "rating": 1.1071
+   },
+   {
+    "team": "Cincinnati",
+    "key": "cincinnati",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.4626,
+    "rating": 0.8338
    },
    {
     "team": "Texas Tech",
@@ -25776,15 +25776,6 @@
     "rating": 0.9765
    },
    {
-    "team": "Arizona St.",
-    "key": "ariz st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.3563,
-    "rating": 0.6343
-   },
-   {
     "team": "Oklahoma St.",
     "key": "okla st",
     "confW": 0,
@@ -25792,6 +25783,15 @@
     "remaining": 17,
     "pVsAverage": 0.3279,
     "rating": 0.5773
+   },
+   {
+    "team": "Arizona St.",
+    "key": "ariz st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.3563,
+    "rating": 0.6343
    },
    {
     "team": "West Virginia",
