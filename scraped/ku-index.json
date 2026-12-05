@@ -9578,6 +9578,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650681": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "Notre Dame",
+    "seo": "notre-dame",
+    "score": 73,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "TCU",
+    "seo": "tcu",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650925": {
    "date": "2026-11-15",
    "season": "2026",
@@ -9904,6 +9926,28 @@
     "winner": false,
     "rank": null,
     "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651512": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "St. John's (NY)",
+    "seo": "st-johns-ny",
+    "score": 64,
+    "winner": true,
+    "rank": 15,
+    "inConference": false
+   },
+   "away": {
+    "name": "Arizona",
+    "seo": "arizona",
+    "score": 62,
+    "winner": false,
+    "rank": 6,
+    "inConference": true
    },
    "conferenceGame": false,
    "bracket": false
@@ -10524,6 +10568,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652751": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "Baylor",
+    "seo": "baylor",
+    "score": 90,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Memphis",
+    "seo": "memphis",
+    "score": 76,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652853": {
    "date": "2026-11-02",
    "season": "2026",
@@ -10715,6 +10781,28 @@
     "name": "Tennessee St.",
     "seo": "tennessee-st",
     "score": 71,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653036": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 59,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Oklahoma",
+    "seo": "oklahoma",
+    "score": 54,
     "winner": false,
     "rank": null,
     "inConference": false
