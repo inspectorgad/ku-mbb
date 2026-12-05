@@ -9446,6 +9446,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650340": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "Utah",
+    "seo": "utah",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Washington",
+    "seo": "washington",
+    "score": 67,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650342": {
    "date": "2026-11-17",
    "season": "2026",
@@ -9728,6 +9750,28 @@
     "winner": false,
     "rank": null,
     "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650983": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "Northwestern",
+    "seo": "northwestern",
+    "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "BYU",
+    "seo": "byu",
+    "score": 91,
+    "winner": true,
+    "rank": 21,
+    "inConference": true
    },
    "conferenceGame": false,
    "bracket": false
@@ -10759,6 +10803,28 @@
     "name": "Grand Canyon",
     "seo": "grand-canyon",
     "score": 58,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6652901": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "Oklahoma St.",
+    "seo": "oklahoma-st",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Saint Mary's (CA)",
+    "seo": "st-marys-ca",
+    "score": 65,
     "winner": false,
     "rank": null,
     "inConference": false
