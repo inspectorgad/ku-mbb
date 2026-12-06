@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-06T09:28:01Z",
+ "generatedAt": "2026-12-06T21:29:27Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -23069,6 +23069,16 @@
   },
   {
    "season": "2026-27",
+   "team": "UCF",
+   "seo": "ucf",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 7,
+   "overallL": 3,
+   "nationalRank": null
+  },
+  {
+   "season": "2026-27",
    "team": "Baylor",
    "seo": "baylor",
    "confW": 0,
@@ -23081,16 +23091,6 @@
    "season": "2026-27",
    "team": "Iowa St.",
    "seo": "iowa-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 6,
-   "overallL": 3,
-   "nationalRank": null
-  },
-  {
-   "season": "2026-27",
-   "team": "UCF",
-   "seo": "ucf",
    "confW": 0,
    "confL": 0,
    "overallW": 6,
@@ -25803,6 +25803,15 @@
     "rating": 0.7876
    },
    {
+    "team": "UCF",
+    "key": "ucf",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.4472,
+    "rating": 0.8057
+   },
+   {
     "team": "Baylor",
     "key": "baylor",
     "confW": 0,
@@ -25819,15 +25828,6 @@
     "remaining": 16,
     "pVsAverage": 0.8147,
     "rating": 1.5704
-   },
-   {
-    "team": "UCF",
-    "key": "ucf",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.4472,
-    "rating": 0.8057
    },
    {
     "team": "Colorado",
