@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-05T23:28:11Z",
+ "generatedAt": "2026-12-06T02:44:31Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -22983,7 +22983,7 @@
    "seo": "houston",
    "confW": 0,
    "confL": 0,
-   "overallW": 9,
+   "overallW": 10,
    "overallL": 0,
    "nationalRank": 1
   },
@@ -23063,7 +23063,7 @@
    "seo": "west-virginia",
    "confW": 0,
    "confL": 0,
-   "overallW": 6,
+   "overallW": 7,
    "overallL": 2,
    "nationalRank": null
   },
