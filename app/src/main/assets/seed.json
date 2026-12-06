@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-06T02:44:31Z",
+ "generatedAt": "2026-12-06T09:28:01Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -22989,6 +22989,16 @@
   },
   {
    "season": "2026-27",
+   "team": "Cincinnati",
+   "seo": "cincinnati",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 1,
+   "nationalRank": null
+  },
+  {
+   "season": "2026-27",
    "team": "BYU",
    "seo": "byu",
    "confW": 0,
@@ -22996,16 +23006,6 @@
    "overallW": 8,
    "overallL": 1,
    "nationalRank": 21
-  },
-  {
-   "season": "2026-27",
-   "team": "Cincinnati",
-   "seo": "cincinnati",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 1,
-   "nationalRank": null
   },
   {
    "season": "2026-27",
@@ -23079,6 +23079,16 @@
   },
   {
    "season": "2026-27",
+   "team": "Iowa St.",
+   "seo": "iowa-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 6,
+   "overallL": 3,
+   "nationalRank": null
+  },
+  {
+   "season": "2026-27",
    "team": "UCF",
    "seo": "ucf",
    "confW": 0,
@@ -23089,21 +23099,11 @@
   },
   {
    "season": "2026-27",
-   "team": "Iowa St.",
-   "seo": "iowa-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 5,
-   "overallL": 3,
-   "nationalRank": null
-  },
-  {
-   "season": "2026-27",
    "team": "Colorado",
    "seo": "colorado",
    "confW": 0,
    "confL": 0,
-   "overallW": 4,
+   "overallW": 5,
    "overallL": 4,
    "nationalRank": null
   },
@@ -25740,15 +25740,6 @@
     "rating": 0.9765
    },
    {
-    "team": "BYU",
-    "key": "byu",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.6119,
-    "rating": 1.1071
-   },
-   {
     "team": "Cincinnati",
     "key": "cincinnati",
     "confW": 0,
@@ -25756,6 +25747,15 @@
     "remaining": 17,
     "pVsAverage": 0.4626,
     "rating": 0.8338
+   },
+   {
+    "team": "BYU",
+    "key": "byu",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.6119,
+    "rating": 1.1071
    },
    {
     "team": "Texas Tech",
@@ -25812,15 +25812,6 @@
     "rating": 0.8243
    },
    {
-    "team": "UCF",
-    "key": "ucf",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.4472,
-    "rating": 0.8057
-   },
-   {
     "team": "Iowa St.",
     "key": "iowa st",
     "confW": 0,
@@ -25828,6 +25819,15 @@
     "remaining": 16,
     "pVsAverage": 0.8147,
     "rating": 1.5704
+   },
+   {
+    "team": "UCF",
+    "key": "ucf",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.4472,
+    "rating": 0.8057
    },
    {
     "team": "Colorado",
