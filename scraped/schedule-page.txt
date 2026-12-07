@@ -7,15 +7,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Men's Basketball versus West Virginia on November 18, 2026 , Win , 86, to, 82
-Final
-Nov 18
-Men's Basketball
-86
-vs West Virginia
-82
-Story Recap
-Boxscore
 Completed Event: Men's Basketball versus #8 Houston on November 19, 2026 , Loss , 83, to, 92
 Final
 Nov 19
@@ -51,13 +42,13 @@ vs Northern Iowa
 57
 Story Recap
 Boxscore
-Upcoming Event: Men's Basketball versus Missouri on December 6, 2026 at 4 p.m. CT
-Live
+Completed Event: Men's Basketball versus Missouri on December 6, 2026 , Win , 97, to, 64
+Final
+Dec 6
 Men's Basketball
-70
+97
 vs Missouri
-51
-Audio
+64
 Upcoming Event: Men's Basketball at UConn on December 12, 2026 at 7 p.m. CT
 Sat. 12/12/26
 -
@@ -90,6 +81,14 @@ Men's Basketball
 vs LSU New Orleans
 Audio
 Stats
+Upcoming Event: Men's Basketball versus West Virginia on January 2, 2027 at 12:30 p.m. CT
+Sat. 01/02/27
+-
+12:30 p.m. CT
+Men's Basketball
+vs West Virginia
+Audio
+Stats
 MENU
 Toggle Navigation
 , Opens in new window
@@ -120,13 +119,13 @@ Storrs, Conn.
 6
 days
 days
-1
+0
 hrs
 hours
-21
+35
 mins
 minutes
-3
+35
 secs
 seconds
 Add To Calendar
@@ -139,11 +138,11 @@ List View
 Table View not selected
 Overall
 Wins
-8
+9
 Losses
 1
 Overall Percentage
-.889
+.900
 Conf
 Wins
 0
@@ -152,7 +151,7 @@ Losses
 Conference Percentage
 .000
 Streak
-W3
+W4
 Home
 Wins
 5
@@ -165,7 +164,7 @@ Losses
 0
 Neutral
 Wins
-3
+4
 Losses
 1
 Skip Ad
@@ -434,17 +433,18 @@ Kansas City, Mo.
 
 TV: ESPN
 
-Dec 6
-(Sun)
+W, 97-64
 
+Dec 6(Sun)
 4 p.m. CT
 
 Game Center
-Listen
+Box Score
 History
 
 Sponsored by:
 
+Game Info
 at
 UConn
 
