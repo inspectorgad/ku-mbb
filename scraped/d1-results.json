@@ -11557,6 +11557,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651724": {
+   "date": "2026-12-06",
+   "season": "2026",
+   "home": {
+    "name": "California",
+    "seo": "california",
+    "score": 70,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Vanderbilt",
+    "seo": "vanderbilt",
+    "score": 87,
+    "winner": true,
+    "rank": 12,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651744": {
    "date": "2026-11-06",
    "season": "2026",
