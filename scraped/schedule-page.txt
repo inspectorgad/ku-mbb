@@ -121,13 +121,13 @@ Storrs, Conn.
 4
 days
 days
-17
+12
 hrs
 hours
-42
+37
 mins
 minutes
-34
+45
 secs
 seconds
 Add To Calendar
