@@ -9875,6 +9875,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651424": {
+   "date": "2026-12-08",
+   "season": "2026",
+   "home": {
+    "name": "Houston",
+    "seo": "houston",
+    "score": 84,
+    "winner": true,
+    "rank": 1,
+    "inConference": true
+   },
+   "away": {
+    "name": "Alabama",
+    "seo": "alabama",
+    "score": 78,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651500": {
    "date": "2026-11-02",
    "season": "2026",
@@ -11894,6 +11916,28 @@
     "score": 78,
     "winner": false,
     "rank": 3,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655540": {
+   "date": "2026-12-08",
+   "season": "2026",
+   "home": {
+    "name": "Texas Tech",
+    "seo": "texas-tech",
+    "score": 79,
+    "winner": true,
+    "rank": 8,
+    "inConference": true
+   },
+   "away": {
+    "name": "Omaha",
+    "seo": "neb-omaha",
+    "score": 38,
+    "winner": false,
+    "rank": null,
     "inConference": false
    },
    "conferenceGame": false,
