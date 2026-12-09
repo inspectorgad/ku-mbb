@@ -9633,6 +9633,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650683": {
+   "date": "2026-12-08",
+   "season": "2026",
+   "home": {
+    "name": "TCU",
+    "seo": "tcu",
+    "score": 88,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Alabama St.",
+    "seo": "alabama-st",
+    "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650703": {
    "date": "2026-12-06",
    "season": "2026",
@@ -10667,6 +10689,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652623": {
+   "date": "2026-12-08",
+   "season": "2026",
+   "home": {
+    "name": "Kansas St.",
+    "seo": "kansas-st",
+    "score": 81,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "IU Indy",
+    "seo": "iu-indy",
+    "score": 66,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652691": {
    "date": "2026-11-14",
    "season": "2026",
@@ -11232,6 +11276,28 @@
     "name": "Montana",
     "seo": "montana",
     "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653737": {
+   "date": "2026-12-08",
+   "season": "2026",
+   "home": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 88,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Mercer",
+    "seo": "mercer",
+    "score": 63,
     "winner": false,
     "rank": null,
     "inConference": false
