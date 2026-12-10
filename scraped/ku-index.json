@@ -9194,6 +9194,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648941": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Utah",
+    "seo": "utah",
+    "score": 77,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "California Baptist",
+    "seo": "california-baptist",
+    "score": 80,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649598": {
    "date": "2026-11-12",
    "season": "2026",
@@ -10558,6 +10580,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652465": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Pittsburgh",
+    "seo": "pittsburgh",
+    "score": 59,
+    "winner": false,
+    "rank": 23,
+    "inConference": false
+   },
+   "away": {
+    "name": "West Virginia",
+    "seo": "west-virginia",
+    "score": 93,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652609": {
    "date": "2026-11-02",
    "season": "2026",
@@ -10793,6 +10837,28 @@
     "name": "Memphis",
     "seo": "memphis",
     "score": 76,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6652755": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Baylor",
+    "seo": "baylor",
+    "score": 85,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Queens (NC)",
+    "seo": "queens-nc",
+    "score": 60,
     "winner": false,
     "rank": null,
     "inConference": false
