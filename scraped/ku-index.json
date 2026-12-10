@@ -9854,6 +9854,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650985": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "BYU",
+    "seo": "byu",
+    "score": 82,
+    "winner": false,
+    "rank": 19,
+    "inConference": true
+   },
+   "away": {
+    "name": "Utah St.",
+    "seo": "utah-st",
+    "score": 95,
+    "winner": true,
+    "rank": 25,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651295": {
    "date": "2026-12-02",
    "season": "2026",
