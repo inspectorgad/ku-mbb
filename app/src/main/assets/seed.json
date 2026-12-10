@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-10T04:33:24Z",
+ "generatedAt": "2026-12-10T07:07:31Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -23615,17 +23615,6 @@
   },
   {
    "season": "2026-27",
-   "team": "BYU",
-   "seo": "byu",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 1,
-   "nationalRank": 19,
-   "netRank": 26
-  },
-  {
-   "season": "2026-27",
    "team": "Texas Tech",
    "seo": "texas-tech",
    "confW": 0,
@@ -23656,6 +23645,17 @@
    "overallL": 2,
    "nationalRank": null,
    "netRank": 76
+  },
+  {
+   "season": "2026-27",
+   "team": "BYU",
+   "seo": "byu",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 8,
+   "overallL": 2,
+   "nationalRank": 19,
+   "netRank": 26
   },
   {
    "season": "2026-27",
@@ -26359,15 +26359,6 @@
     "rating": 1.4953
    },
    {
-    "team": "BYU",
-    "key": "byu",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.7868,
-    "rating": 1.8589
-   },
-   {
     "team": "Texas Tech",
     "key": "texas tech",
     "confW": 0,
@@ -26393,6 +26384,15 @@
     "remaining": 17,
     "pVsAverage": 0.2686,
     "rating": 0.8167
+   },
+   {
+    "team": "BYU",
+    "key": "byu",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.7868,
+    "rating": 1.8589
    },
    {
     "team": "Oklahoma St.",
