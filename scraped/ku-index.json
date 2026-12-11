@@ -206,7 +206,8 @@
   "2026-12-07": true,
   "2026-12-08": true,
   "2026-12-09": true,
-  "2026-12-10": true
+  "2026-12-10": true,
+  "2026-12-11": true
  },
  "games": {
   "6501504": {
@@ -10794,6 +10795,28 @@
     "seo": "colorado",
     "score": 53,
     "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6652736": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "Iowa",
+    "seo": "iowa",
+    "score": 61,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Iowa St.",
+    "seo": "iowa-st",
+    "score": 73,
+    "winner": true,
     "rank": null,
     "inConference": true
    },
