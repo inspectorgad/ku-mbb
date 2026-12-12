@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-11T08:41:25Z",
+ "generatedAt": "2026-12-12T06:45:37Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -23725,6 +23725,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Kansas St.",
+   "seo": "kansas-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 5,
+   "overallL": 6,
+   "nationalRank": null,
+   "netRank": 175
+  },
+  {
+   "season": "2026-27",
    "team": "Utah",
    "seo": "utah",
    "confW": 0,
@@ -23733,17 +23744,6 @@
    "overallL": 5,
    "nationalRank": null,
    "netRank": 219
-  },
-  {
-   "season": "2026-27",
-   "team": "Kansas St.",
-   "seo": "kansas-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 4,
-   "overallL": 6,
-   "nationalRank": null,
-   "netRank": 175
   }
  ],
  "polls": [
@@ -26449,15 +26449,6 @@
     "rating": 0.7514
    },
    {
-    "team": "Utah",
-    "key": "utah",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.0317,
-    "rating": -0.2496
-   },
-   {
     "team": "Kansas St.",
     "key": "kansas st",
     "confW": 0,
@@ -26465,6 +26456,15 @@
     "remaining": 16,
     "pVsAverage": 0.0604,
     "rating": 0.0549
+   },
+   {
+    "team": "Utah",
+    "key": "utah",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.0317,
+    "rating": -0.2496
    }
   ],
   "unrated": [
