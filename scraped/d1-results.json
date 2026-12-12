@@ -206,7 +206,8 @@
   "2026-12-08": true,
   "2026-12-09": true,
   "2026-12-10": true,
-  "2026-12-11": true
+  "2026-12-11": true,
+  "2026-12-12": true
  },
  "games": {
   "6648870": {
@@ -3701,6 +3702,28 @@
     "seo": "northern-ky",
     "score": 84,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6649671": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Columbia",
+    "seo": "columbia",
+    "score": 88,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Army West Point",
+    "seo": "army",
+    "score": 82,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -7777,6 +7800,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650589": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Liberty",
+    "seo": "liberty",
+    "score": 118,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Ky. Christian",
+    "seo": "ky-christian",
+    "score": 47,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650631": {
    "date": "2026-11-10",
    "season": "2026",
@@ -11577,6 +11622,28 @@
     "seo": "north-carolina-st",
     "score": 79,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651460": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "NC State",
+    "seo": "north-carolina-st",
+    "score": 80,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "UNC Greensboro",
+    "seo": "unc-greensboro",
+    "score": 49,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -20508,6 +20575,28 @@
     "name": "The Citadel",
     "seo": "citadel",
     "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653017": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Drake",
+    "seo": "drake",
+    "score": 85,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "N.C. Central",
+    "seo": "nc-central",
+    "score": 67,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -30767,6 +30856,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6654493": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Northern Ky.",
+    "seo": "northern-ky",
+    "score": 82,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "South Carolina St.",
+    "seo": "south-carolina-st",
+    "score": 76,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6654503": {
    "date": "2026-11-02",
    "season": "2026",
@@ -40293,6 +40404,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655810": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "North Ala.",
+    "seo": "north-ala",
+    "score": 118,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Cumberland (TN)",
+    "seo": "cumberland-tn",
+    "score": 71,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655814": {
    "date": "2026-11-02",
    "season": "2026",
@@ -43411,6 +43544,28 @@
     "seo": "st-ambrose",
     "score": 61,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6656257": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Western Ill.",
+    "seo": "western-ill",
+    "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Tennessee St.",
+    "seo": "tennessee-st",
+    "score": 70,
+    "winner": true,
     "rank": null,
     "inConference": false
    },

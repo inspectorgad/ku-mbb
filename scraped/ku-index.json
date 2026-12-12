@@ -207,7 +207,8 @@
   "2026-12-08": true,
   "2026-12-09": true,
   "2026-12-10": true,
-  "2026-12-11": true
+  "2026-12-11": true,
+  "2026-12-12": true
  },
  "games": {
   "6501504": {
@@ -468,6 +469,13 @@
    "home": "Missouri",
    "away": "Kansas",
    "boxscored": true
+  },
+  "6651366": {
+   "date": "2026-12-12",
+   "final": false,
+   "home": "UConn",
+   "away": "Kansas",
+   "boxscored": false
   },
   "6652302": {
    "date": "2026-12-01",
