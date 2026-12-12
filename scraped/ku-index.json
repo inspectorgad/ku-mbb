@@ -10347,6 +10347,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651907": {
+   "date": "2026-12-12",
+   "season": "2026",
+   "home": {
+    "name": "Indiana",
+    "seo": "indiana",
+    "score": 82,
+    "winner": true,
+    "rank": 15,
+    "inConference": false
+   },
+   "away": {
+    "name": "UCF",
+    "seo": "ucf",
+    "score": 80,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651939": {
    "date": "2026-11-03",
    "season": "2026",
