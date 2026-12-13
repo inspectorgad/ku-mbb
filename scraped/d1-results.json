@@ -21419,6 +21419,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652993": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Hawaii",
+    "seo": "hawaii",
+    "score": 81,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Southeastern La.",
+    "seo": "southeastern-la",
+    "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652996": {
    "date": "2026-11-16",
    "season": "2026",
@@ -38088,6 +38110,28 @@
     "name": "North Dakota St.",
     "seo": "north-dakota-st",
     "score": 73,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655269": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Murray St.",
+    "seo": "murray-st",
+    "score": 83,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Santa Clara",
+    "seo": "santa-clara",
+    "score": 65,
     "winner": false,
     "rank": null,
     "inConference": false
