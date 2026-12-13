@@ -2257,6 +2257,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649338": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "West Florida",
+    "seo": "west-florida",
+    "score": 73,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Navy",
+    "seo": "navy",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649380": {
    "date": "2026-11-02",
    "season": "2026",
@@ -3218,6 +3240,28 @@
     "name": "Southern Va.",
     "seo": "southern-va",
     "score": 45,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6649552": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Virginia",
+    "seo": "virginia",
+    "score": 92,
+    "winner": true,
+    "rank": 11,
+    "inConference": false
+   },
+   "away": {
+    "name": "Western Caro.",
+    "seo": "western-caro",
+    "score": 54,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -15237,6 +15281,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652246": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "FGCU",
+    "seo": "fgcu",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Alcorn",
+    "seo": "alcorn",
+    "score": 76,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652247": {
    "date": "2026-11-28",
    "season": "2026",
@@ -24587,6 +24653,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653481": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Virginia Tech",
+    "seo": "virginia-tech",
+    "score": 86,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Radford",
+    "seo": "radford",
+    "score": 48,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653490": {
    "date": "2026-11-02",
    "season": "2026",
@@ -31400,6 +31488,28 @@
     "name": "CarolinaU",
     "seo": "piedmont-intl",
     "score": 47,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6654365": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "App State",
+    "seo": "appalachian-st",
+    "score": 89,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "East Carolina",
+    "seo": "east-carolina",
+    "score": 62,
     "winner": false,
     "rank": null,
     "inConference": false
