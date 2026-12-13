@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-12T21:00:34Z",
+ "generatedAt": "2026-12-13T01:33:25Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -23415,7 +23415,7 @@
    "seo": "tcu",
    "confW": 1,
    "confL": 0,
-   "overallW": 8,
+   "overallW": 9,
    "overallL": 2,
    "nationalRank": null,
    "netRank": 27
@@ -23630,10 +23630,21 @@
    "seo": "arizona",
    "confW": 0,
    "confL": 0,
-   "overallW": 8,
+   "overallW": 9,
    "overallL": 2,
    "nationalRank": 13,
    "netRank": 10
+  },
+  {
+   "season": "2026-27",
+   "team": "BYU",
+   "seo": "byu",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 2,
+   "nationalRank": 19,
+   "netRank": 33
   },
   {
    "season": "2026-27",
@@ -23648,28 +23659,6 @@
   },
   {
    "season": "2026-27",
-   "team": "BYU",
-   "seo": "byu",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 2,
-   "nationalRank": 19,
-   "netRank": 33
-  },
-  {
-   "season": "2026-27",
-   "team": "Oklahoma St.",
-   "seo": "oklahoma-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 2,
-   "nationalRank": null,
-   "netRank": 17
-  },
-  {
-   "season": "2026-27",
    "team": "West Virginia",
    "seo": "west-virginia",
    "confW": 0,
@@ -23678,6 +23667,17 @@
    "overallL": 2,
    "nationalRank": null,
    "netRank": 8
+  },
+  {
+   "season": "2026-27",
+   "team": "Oklahoma St.",
+   "seo": "oklahoma-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 8,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 17
   },
   {
    "season": "2026-27",
@@ -26377,15 +26377,6 @@
     "rating": 1.5147
    },
    {
-    "team": "Arizona St.",
-    "key": "ariz st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.244,
-    "rating": 0.7977
-   },
-   {
     "team": "BYU",
     "key": "byu",
     "confW": 0,
@@ -26395,13 +26386,13 @@
     "rating": 1.8178
    },
    {
-    "team": "Oklahoma St.",
-    "key": "okla st",
+    "team": "Arizona St.",
+    "key": "ariz st",
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.6995,
-    "rating": 1.69
+    "pVsAverage": 0.244,
+    "rating": 0.7977
    },
    {
     "team": "West Virginia",
@@ -26411,6 +26402,15 @@
     "remaining": 17,
     "pVsAverage": 0.8335,
     "rating": 2.036
+   },
+   {
+    "team": "Oklahoma St.",
+    "key": "okla st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.6995,
+    "rating": 1.69
    },
    {
     "team": "Baylor",
