@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-13T03:39:32Z",
+ "generatedAt": "2026-12-13T05:23:02Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -24336,7 +24336,7 @@
    "confW": 0,
    "confL": 0,
    "overallW": 5,
-   "overallL": 4,
+   "overallL": 5,
    "nationalRank": null,
    "netRank": 80
   },
