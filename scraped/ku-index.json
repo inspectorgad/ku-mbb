@@ -11800,6 +11800,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6654726": {
+   "date": "2026-12-12",
+   "season": "2026",
+   "home": {
+    "name": "Colorado",
+    "seo": "colorado",
+    "score": 70,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Central Ark.",
+    "seo": "central-ark",
+    "score": 72,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6654745": {
    "date": "2026-11-10",
    "season": "2026",

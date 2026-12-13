@@ -6,14 +6,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Men's Basketball versus #8 Houston on November 19, 2026 , Loss , 83, to, 92
-Final
-Nov 19
-Men's Basketball
-83
-vs #8 Houston
-92
-Boxscore
 Completed Event: Men's Basketball versus Denver on November 23, 2026 , Win , 84, to, 67
 Final
 Nov 23
@@ -50,14 +42,15 @@ vs Missouri
 64
 Story Recap
 Boxscore
-Upcoming Event: Men's Basketball at UConn on December 12, 2026 at 7 p.m. CT
-Sat. 12/12/26
--
-7 p.m. CT
+Completed Event: Men's Basketball at UConn on December 12, 2026 , Loss , 77, to, 84
+Final
+Dec 12
 Men's Basketball
+77
 at UConn
-Audio
-Stats
+84
+Story Recap
+Boxscore
 Upcoming Event: Men's Basketball versus Ohio State on December 19, 2026 at 11 a.m. CT
 Sat. 12/19/26
 -
@@ -90,6 +83,13 @@ Men's Basketball
 vs West Virginia
 Audio
 Stats
+Upcoming Event: Men's Basketball at Utah on January 6, 2027 at 10 p.m. CT
+Wed. 01/06/27
+-
+10 p.m. CT
+Men's Basketball
+at Utah
+Audio
 MENU
 Toggle Navigation
 , Opens in new window
@@ -498,12 +498,12 @@ bcowgill@ku.edu
 Full Bio 
 for Bill Cowgill, MEd, ATC, LAT
 Related News
+No. 5 Kansas falls short at No. 20 UConn 84-77
+Saturday, December 12
 No. 5 Kansas Plays at No. 20 UConn Saturday
 Thursday, December 10
 Bill Self Press Conference
 Thursday, December 10
-Kaufman-Renn Named to Big 12 Starting Five
-Monday, December 07
 All News
 Related Videos
 Hawk Talk with Bill Self
