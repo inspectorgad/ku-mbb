@@ -473,10 +473,10 @@
   },
   "6651366": {
    "date": "2026-12-12",
-   "final": false,
+   "final": true,
    "home": "UConn",
    "away": "Kansas",
-   "boxscored": false
+   "boxscored": true
   },
   "6652302": {
    "date": "2026-12-01",
@@ -9970,6 +9970,28 @@
     "winner": false,
     "rank": 3,
     "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651366": {
+   "date": "2026-12-12",
+   "season": "2026",
+   "home": {
+    "name": "UConn",
+    "seo": "uconn",
+    "score": 84,
+    "winner": true,
+    "rank": 20,
+    "inConference": false
+   },
+   "away": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 77,
+    "winner": false,
+    "rank": 5,
+    "inConference": true
    },
    "conferenceGame": false,
    "bracket": false

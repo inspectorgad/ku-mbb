@@ -51,11 +51,11 @@ vs Missouri
 Story Recap
 Boxscore
 Upcoming Event: Men's Basketball at UConn on December 12, 2026 at 7 p.m. CT
-Live
+Sat. 12/12/26
+-
+7 p.m. CT
 Men's Basketball
-14
 at UConn
-9
 Audio
 Stats
 Upcoming Event: Men's Basketball versus Ohio State on December 19, 2026 at 11 a.m. CT
@@ -120,13 +120,13 @@ New York, N.Y.
 6
 days
 days
-15
+13
 hrs
 hours
-26
+20
 mins
 minutes
-35
+27
 secs
 seconds
 Add To Calendar
@@ -141,9 +141,9 @@ Overall
 Wins
 9
 Losses
-1
+2
 Overall Percentage
-.900
+.818
 Conf
 Wins
 0
@@ -152,7 +152,7 @@ Losses
 Conference Percentage
 .000
 Streak
-W4
+L1
 Home
 Wins
 5
@@ -162,7 +162,7 @@ Away
 Wins
 0
 Losses
-0
+1
 Neutral
 Wins
 4
@@ -456,14 +456,13 @@ Storrs, Conn.
 
 TV: FOX
 
-Dec 12
-(Sat)
+L, 77-84
 
+Dec 12(Sat)
 7 p.m. CT
 
 Game Center
-Listen
-Live Stats
+Photos
 History
 CBS Sports Classic
 vs

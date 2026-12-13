@@ -178,8 +178,8 @@
   "time": "19:00",
   "tv": "FOX",
   "event": null,
-  "teamScore": null,
-  "opponentScore": null
+  "teamScore": 77,
+  "opponentScore": 84
  },
  {
   "date": "2026-12-19",
