@@ -29868,6 +29868,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6654111": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "LMU (CA)",
+    "seo": "loyola-marymount",
+    "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "McNeese",
+    "seo": "mcneese",
+    "score": 75,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6654126": {
    "date": "2026-11-05",
    "season": "2026",
@@ -32481,6 +32503,28 @@
     "score": 73,
     "winner": false,
     "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6654427": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Washington",
+    "seo": "washington",
+    "score": 78,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "UCLA",
+    "seo": "ucla",
+    "score": 91,
+    "winner": true,
+    "rank": 12,
     "inConference": false
    },
    "conferenceGame": false,
@@ -39268,7 +39312,7 @@
    "home": {
     "name": "North Texas",
     "seo": "north-texas",
-    "score": 0,
+    "score": 73,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -39276,8 +39320,8 @@
    "away": {
     "name": "Texas St.",
     "seo": "texas-st",
-    "score": 0,
-    "winner": false,
+    "score": 83,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
