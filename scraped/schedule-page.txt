@@ -120,13 +120,13 @@ New York, N.Y.
 5
 days
 days
-12
+9
 hrs
 hours
-24
+48
 mins
 minutes
-47
+11
 secs
 seconds
 Add To Calendar
