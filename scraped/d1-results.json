@@ -22674,6 +22674,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653164": {
+   "date": "2026-12-14",
+   "season": "2026",
+   "home": {
+    "name": "Sacred Heart",
+    "seo": "sacred-heart",
+    "score": 85,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Queens (NC)",
+    "seo": "queens-nc",
+    "score": 89,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653175": {
    "date": "2026-11-02",
    "season": "2026",
@@ -43794,6 +43816,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655883": {
+   "date": "2026-12-14",
+   "season": "2026",
+   "home": {
+    "name": "Northern Ariz.",
+    "seo": "northern-ariz",
+    "score": 93,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Justice U.",
+    "seo": "justice-col",
+    "score": 65,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655886": {
    "date": "2026-11-05",
    "season": "2026",
@@ -43875,6 +43919,28 @@
     "name": "Fredonia",
     "seo": "fredonia-st",
     "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655890": {
+   "date": "2026-12-14",
+   "season": "2026",
+   "home": {
+    "name": "Mercyhurst",
+    "seo": "mercyhurst",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Mount Aloysius",
+    "seo": "mt-aloysius",
+    "score": 51,
     "winner": false,
     "rank": null,
     "inConference": false
