@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-14T23:18:22Z",
+ "generatedAt": "2026-12-15T07:02:07Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -24214,7 +24214,7 @@
    "seo": "cincinnati",
    "confW": 0,
    "confL": 0,
-   "overallW": 9,
+   "overallW": 10,
    "overallL": 1,
    "nationalRank": null,
    "netRank": 30
@@ -24265,17 +24265,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Arizona St.",
-   "seo": "arizona-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 2,
-   "nationalRank": null,
-   "netRank": 74
-  },
-  {
-   "season": "2026-27",
    "team": "Texas Tech",
    "seo": "texas-tech",
    "confW": 0,
@@ -24284,6 +24273,17 @@
    "overallL": 2,
    "nationalRank": 17,
    "netRank": 14
+  },
+  {
+   "season": "2026-27",
+   "team": "Arizona St.",
+   "seo": "arizona-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 8,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 74
   },
   {
    "season": "2026-27",
@@ -26995,15 +26995,6 @@
     "rating": 1.5811
    },
    {
-    "team": "Arizona St.",
-    "key": "ariz st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.2757,
-    "rating": 0.836
-   },
-   {
     "team": "Texas Tech",
     "key": "texas tech",
     "confW": 0,
@@ -27011,6 +27002,15 @@
     "remaining": 17,
     "pVsAverage": 0.7607,
     "rating": 1.7946
+   },
+   {
+    "team": "Arizona St.",
+    "key": "ariz st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.2757,
+    "rating": 0.836
    },
    {
     "team": "Iowa St.",
