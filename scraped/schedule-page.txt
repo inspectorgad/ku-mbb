@@ -120,13 +120,13 @@ New York, N.Y.
 4
 days
 days
-5
+3
 hrs
 hours
-59
+30
 mins
 minutes
-45
+5
 secs
 seconds
 Add To Calendar
