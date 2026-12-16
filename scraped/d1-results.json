@@ -5406,6 +5406,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650004": {
+   "date": "2026-12-15",
+   "season": "2026",
+   "home": {
+    "name": "Seattle U",
+    "seo": "seattle",
+    "score": 81,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Austin Peay",
+    "seo": "austin-peay",
+    "score": 61,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650040": {
    "date": "2026-11-02",
    "season": "2026",
