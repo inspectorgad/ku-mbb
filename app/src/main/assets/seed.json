@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-15T15:42:39Z",
+ "generatedAt": "2026-12-16T04:31:45Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -24221,6 +24221,17 @@
   },
   {
    "season": "2026-27",
+   "team": "BYU",
+   "seo": "byu",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 10,
+   "overallL": 2,
+   "nationalRank": 24,
+   "netRank": 26
+  },
+  {
+   "season": "2026-27",
    "team": "Arizona",
    "seo": "arizona",
    "confW": 0,
@@ -24229,17 +24240,6 @@
    "overallL": 2,
    "nationalRank": 11,
    "netRank": 9
-  },
-  {
-   "season": "2026-27",
-   "team": "BYU",
-   "seo": "byu",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 2,
-   "nationalRank": 24,
-   "netRank": 26
   },
   {
    "season": "2026-27",
@@ -24254,6 +24254,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Texas Tech",
+   "seo": "texas-tech",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 2,
+   "nationalRank": 17,
+   "netRank": 14
+  },
+  {
+   "season": "2026-27",
    "team": "West Virginia",
    "seo": "west-virginia",
    "confW": 0,
@@ -24262,17 +24273,6 @@
    "overallL": 2,
    "nationalRank": 22,
    "netRank": 7
-  },
-  {
-   "season": "2026-27",
-   "team": "Texas Tech",
-   "seo": "texas-tech",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 2,
-   "nationalRank": 17,
-   "netRank": 14
   },
   {
    "season": "2026-27",
@@ -24335,7 +24335,7 @@
    "seo": "colorado",
    "confW": 0,
    "confL": 0,
-   "overallW": 5,
+   "overallW": 6,
    "overallL": 5,
    "nationalRank": null,
    "netRank": 88
@@ -26968,15 +26968,6 @@
     "rating": 1.3797
    },
    {
-    "team": "Arizona",
-    "key": "ariz",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.8229,
-    "rating": 1.9649
-   },
-   {
     "team": "BYU",
     "key": "byu",
     "confW": 0,
@@ -26986,13 +26977,13 @@
     "rating": 1.5157
    },
    {
-    "team": "West Virginia",
-    "key": "west va",
+    "team": "Arizona",
+    "key": "ariz",
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.6582,
-    "rating": 1.567
+    "pVsAverage": 0.8229,
+    "rating": 1.9649
    },
    {
     "team": "Texas Tech",
@@ -27002,6 +26993,15 @@
     "remaining": 17,
     "pVsAverage": 0.7592,
     "rating": 1.7899
+   },
+   {
+    "team": "West Virginia",
+    "key": "west va",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.6582,
+    "rating": 1.567
    },
    {
     "team": "Arizona St.",
