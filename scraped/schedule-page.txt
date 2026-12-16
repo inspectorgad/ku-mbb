@@ -117,16 +117,16 @@ New York, N.Y.
 
 11 a.m. CT
 
-3
+2
 days
 days
-0
+21
 hrs
 hours
-41
+21
 mins
 minutes
-41
+13
 secs
 seconds
 Add To Calendar
