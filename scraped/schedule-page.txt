@@ -120,13 +120,13 @@ New York, N.Y.
 3
 days
 days
-20
+15
 hrs
 hours
-6
+29
 mins
 minutes
-11
+24
 secs
 seconds
 Add To Calendar
@@ -893,7 +893,7 @@ Thursday, December 10
 All News
 Related Videos
 Hawk Talk with Bill Self
-Thursday, December 10
+Tuesday, December 15
 Men's Basketball Highlights vs Missouri
 Monday, December 07
 Men's Basketball Highlights vs Northern Iowa
