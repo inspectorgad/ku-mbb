@@ -1,36 +1,6 @@
 SKIP TO MAIN CONTENT
 Sport
 Men's Basketball
-TUE, MAR 10
-/
-FINAL
-BYU Cougars
-105
-Kansas State
-91
-Neutral
-Men's Basketball
-Links
-WED, MAR 11
-/
-FINAL
-BYU Cougars
-68
-West Virginia
-48
-Neutral
-Men's Basketball
-Links
-THU, MAR 12
-/
-FINAL
-BYU Cougars
-66
-No. 5 Houston
-73
-Neutral
-Men's Basketball
-Links
 THU, MAR 19
 /
 FINAL
@@ -153,25 +123,31 @@ Men's Basketball
 Links
 WED, DEC 9
 /
-8:00 PM MST
-Utah State
+FINAL
+No. 25 Utah State
+95
 BYU Cougars
+82
 HOME
 Men's Basketball
 Links
 SAT, DEC 12
 /
-2:30 PM MST
+FINAL
 Cal State Fullerton
+57
 BYU Cougars
+98
 HOME
 Men's Basketball
 Links
 TUE, DEC 15
 /
-7:00 PM MST
+FINAL
 Weber State
+57
 BYU Cougars
+106
 HOME
 Men's Basketball
 Links
@@ -210,7 +186,7 @@ Links
 SAT, JAN 9
 /
 11:00 AM MST
-No. 10 Kansas
+No. 12 Kansas
 BYU Cougars
 HOME
 Men's Basketball
@@ -219,7 +195,7 @@ TUE, JAN 12
 /
 9:00 PM MST
 BYU Cougars
-No. 6 Arizona
+No. 11 Arizona
 Away
 Men's Basketball
 Links
@@ -242,7 +218,7 @@ Links
 SAT, JAN 23
 /
 12:00 PM MST
-West Virginia
+No. 22 West Virginia
 BYU Cougars
 HOME
 Men's Basketball
@@ -259,7 +235,7 @@ SAT, JAN 30
 /
 12:00 PM MST
 BYU Cougars
-No. 1 Houston
+No. 3 Houston
 Away
 Men's Basketball
 Links
@@ -269,6 +245,30 @@ TUE, FEB 2
 Baylor
 BYU Cougars
 HOME
+Men's Basketball
+Links
+SAT, FEB 6
+/
+7:30 PM MST
+BYU Cougars
+Utah
+Away
+Men's Basketball
+Links
+SAT, FEB 13
+/
+1:30 PM MST
+Kansas State
+BYU Cougars
+HOME
+Men's Basketball
+Links
+WED, FEB 17
+/
+7:00 PM MST
+BYU Cougars
+Colorado
+Away
 Men's Basketball
 Links
 Teams
@@ -295,7 +295,7 @@ Media Info
 Recruiting
 Gen AIPI FB+MBB Menu
 Opens in a new window
-MBB vs Utah & Cal State
+MBB vs La Salle
 Opens in a new window
 MEN'S BASKETBALL 2026-2027
 ROSTER
@@ -305,7 +305,9 @@ Season
 2026-2027
 View
 Card
+Search roster by name, jersey number, position, class, hometown or school
 Print
+
 MEN'S BASKETBALL ROSTER
 #0
 JAXON KOHLER
@@ -507,7 +509,7 @@ GRADUATE ASSISTANT
 TAI WALTERS-WHITAKER
 GRADUATE ASSISTANT
 TRE RISK
-GRADUATE ASSISTANT
+GRADUATE ASSISTANT - OPERATIONS DIRECTOR
 MEN'S BASKETBALL SUPPORT STAFF
 SAMANTHA YOUNG
 EXECUTIVE ASSISTANT
