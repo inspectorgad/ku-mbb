@@ -29542,6 +29542,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653837": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Youngstown St.",
+    "seo": "youngstown-st",
+    "score": 127,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Penn St.-Shenango",
+    "seo": "penn-st-shenango",
+    "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653859": {
    "date": "2026-11-14",
    "season": "2026",
