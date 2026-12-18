@@ -22392,6 +22392,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652909": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Fla. Atlantic",
+    "seo": "fla-atlantic",
+    "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Loyola Chicago",
+    "seo": "loyola-chicago",
+    "score": 72,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652911": {
    "date": "2026-12-12",
    "season": "2026",
@@ -36604,6 +36626,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6654766": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Charleston So.",
+    "seo": "charleston-so",
+    "score": 102,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Piedmont",
+    "seo": "piedmont",
+    "score": 65,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6654767": {
    "date": "2026-11-07",
    "season": "2026",
@@ -44700,6 +44744,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655682": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "UIC",
+    "seo": "ill-chicago",
+    "score": 63,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Charlotte",
+    "seo": "charlotte",
+    "score": 67,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655684": {
    "date": "2026-11-29",
    "season": "2026",
@@ -50105,6 +50171,28 @@
     "name": "Ecclesia",
     "seo": "ecclesia",
     "score": 70,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6656362": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Ark.-Pine Bluff",
+    "seo": "ark-pine-bluff",
+    "score": 109,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Champion Chris.",
+    "seo": "champion-bapt",
+    "score": 56,
     "winner": false,
     "rank": null,
     "inConference": false
