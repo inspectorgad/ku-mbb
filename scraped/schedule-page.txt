@@ -120,13 +120,13 @@ New York, N.Y.
 1
 days
 days
-19
+16
 hrs
 hours
-30
+0
 mins
 minutes
-1
+22
 secs
 seconds
 Add To Calendar
