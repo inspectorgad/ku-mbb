@@ -528,10 +528,10 @@
   },
   "6655113": {
    "date": "2026-12-19",
-   "final": false,
+   "final": true,
    "home": "Ohio St.",
    "away": "Kansas",
-   "boxscored": false
+   "boxscored": true
   },
   "6664644": {
    "date": "2026-11-19",
@@ -12315,6 +12315,28 @@
     "winner": false,
     "rank": null,
     "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655113": {
+   "date": "2026-12-19",
+   "season": "2026",
+   "home": {
+    "name": "Ohio St.",
+    "seo": "ohio-st",
+    "score": 82,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 90,
+    "winner": true,
+    "rank": 12,
+    "inConference": true
    },
    "conferenceGame": false,
    "bracket": false

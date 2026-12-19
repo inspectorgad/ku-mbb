@@ -6,15 +6,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Men's Basketball versus Denver on November 23, 2026 , Win , 84, to, 67
-Final
-Nov 23
-Men's Basketball
-84
-vs Denver
-67
-Story Recap
-Boxscore
 Completed Event: Men's Basketball versus Villanova on November 27, 2026 , Win , 65, to, 50
 Final
 Nov 27
@@ -51,14 +42,13 @@ at UConn
 84
 Story Recap
 Boxscore
-Upcoming Event: Men's Basketball versus Ohio State on December 19, 2026 at 11 a.m. CT
-Live
+Completed Event: Men's Basketball versus Ohio State on December 19, 2026 , Win , 90, to, 82
+Final
+Dec 19
 Men's Basketball
-32
+90
 vs Ohio State
-26
-Audio
-Stats
+82
 Upcoming Event: Men's Basketball versus Indiana State on December 22, 2026 at 5 p.m.. CT
 Tue. 12/22/26
 -
@@ -90,6 +80,14 @@ Wed. 01/06/27
 Men's Basketball
 at Utah
 Audio
+Upcoming Event: Men's Basketball at BYU on January 9, 2027 at 12 p.m. CT
+Sat. 01/09/27
+-
+12 p.m. CT
+Men's Basketball
+at BYU
+Audio
+Stats
 MENU
 Toggle Navigation
 , Opens in new window
@@ -120,13 +118,13 @@ Lawrence, Kan.
 3
 days
 days
-5
+3
 hrs
 hours
-7
+25
 mins
 minutes
-4
+44
 secs
 seconds
 Add To Calendar
@@ -139,11 +137,11 @@ List View
 Table View not selected
 Overall
 Wins
-9
+10
 Losses
 2
 Overall Percentage
-.818
+.833
 Conf
 Wins
 0
@@ -152,7 +150,7 @@ Losses
 Conference Percentage
 .000
 Streak
-L1
+W1
 Home
 Wins
 5
@@ -165,7 +163,7 @@ Losses
 1
 Neutral
 Wins
-4
+5
 Losses
 1
 Skip Ad
@@ -476,15 +474,16 @@ New York, N.Y.
 
 TV: CBS
 
-Dec 19
-(Sat)
+W, 90-82
 
+Dec 19(Sat)
 11 a.m. CT
 
 Game Center
-Listen
-Live Stats
+Box Score
+Photos
 History
+Game Info
 vs
 Indiana State
 

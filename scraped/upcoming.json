@@ -192,8 +192,8 @@
   "time": "11:00",
   "tv": "CBS",
   "event": "CBS Sports Classic",
-  "teamScore": null,
-  "opponentScore": null
+  "teamScore": 90,
+  "opponentScore": 82
  },
  {
   "date": "2026-12-22",
