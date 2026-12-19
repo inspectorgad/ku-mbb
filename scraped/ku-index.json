@@ -11637,6 +11637,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653622": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Kansas St.",
+    "seo": "kansas-st",
+    "score": 88,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Little Rock",
+    "seo": "ualr",
+    "score": 76,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653731": {
    "date": "2026-11-02",
    "season": "2026",
@@ -12532,6 +12554,28 @@
     "name": "Purdue",
     "seo": "purdue",
     "score": 43,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655374": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Iowa St.",
+    "seo": "iowa-st",
+    "score": 69,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Missouri St.",
+    "seo": "missouri-st",
+    "score": 55,
     "winner": false,
     "rank": null,
     "inConference": false
