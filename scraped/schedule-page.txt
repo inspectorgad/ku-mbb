@@ -52,11 +52,11 @@ at UConn
 Story Recap
 Boxscore
 Upcoming Event: Men's Basketball versus Ohio State on December 19, 2026 at 11 a.m. CT
-Sat. 12/19/26
--
-11 a.m. CT
+Live
 Men's Basketball
+32
 vs Ohio State
+26
 Audio
 Stats
 Upcoming Event: Men's Basketball versus Indiana State on December 22, 2026 at 5 p.m.. CT
@@ -109,24 +109,24 @@ University of Kansas
 
 vs
 
-Ohio State
+Indiana State
 
-Saturday, December 19
+Tuesday, December 22
 
-New York, N.Y.
+Lawrence, Kan.
 
-11 a.m. CT
+5 p.m.. CT
 
-0
+3
 days
 days
-1
+5
 hrs
 hours
-49
+7
 mins
 minutes
-45
+4
 secs
 seconds
 Add To Calendar
