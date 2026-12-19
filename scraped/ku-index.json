@@ -214,7 +214,8 @@
   "2026-12-15": true,
   "2026-12-16": true,
   "2026-12-17": true,
-  "2026-12-18": true
+  "2026-12-18": true,
+  "2026-12-19": true
  },
  "games": {
   "6501504": {
@@ -524,6 +525,13 @@
    "home": "Kansas",
    "away": "Villanova",
    "boxscored": true
+  },
+  "6655113": {
+   "date": "2026-12-19",
+   "final": false,
+   "home": "Ohio St.",
+   "away": "Kansas",
+   "boxscored": false
   },
   "6664644": {
    "date": "2026-11-19",
