@@ -120,13 +120,13 @@ New York, N.Y.
 0
 days
 days
-6
+1
 hrs
 hours
-1
+49
 mins
 minutes
-3
+45
 secs
 seconds
 Add To Calendar
