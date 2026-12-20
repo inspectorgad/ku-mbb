@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-20T15:27:11Z",
+ "generatedAt": "2026-12-20T20:44:25Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -24814,6 +24814,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Houston",
+   "seo": "houston",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 12,
+   "overallL": 1,
+   "nationalRank": 3,
+   "netRank": 2
+  },
+  {
+   "season": "2026-27",
    "team": "Cincinnati",
    "seo": "cincinnati",
    "confW": 0,
@@ -24822,17 +24833,6 @@
    "overallL": 1,
    "nationalRank": null,
    "netRank": 31
-  },
-  {
-   "season": "2026-27",
-   "team": "Houston",
-   "seo": "houston",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 11,
-   "overallL": 1,
-   "nationalRank": 3,
-   "netRank": 2
   },
   {
    "season": "2026-27",
@@ -24891,6 +24891,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Oklahoma St.",
+   "seo": "oklahoma-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 10,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 25
+  },
+  {
+   "season": "2026-27",
    "team": "Iowa St.",
    "seo": "iowa-st",
    "confW": 0,
@@ -24899,17 +24910,6 @@
    "overallL": 3,
    "nationalRank": null,
    "netRank": 27
-  },
-  {
-   "season": "2026-27",
-   "team": "Oklahoma St.",
-   "seo": "oklahoma-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 3,
-   "nationalRank": null,
-   "netRank": 25
   },
   {
    "season": "2026-27",
@@ -27557,15 +27557,6 @@
     "rating": 1.3449
    },
    {
-    "team": "Cincinnati",
-    "key": "cincinnati",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.5646,
-    "rating": 1.3797
-   },
-   {
     "team": "Houston",
     "key": "houston",
     "confW": 0,
@@ -27573,6 +27564,15 @@
     "remaining": 17,
     "pVsAverage": 0.8824,
     "rating": 2.1726
+   },
+   {
+    "team": "Cincinnati",
+    "key": "cincinnati",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.5646,
+    "rating": 1.3797
    },
    {
     "team": "West Virginia",
@@ -27611,15 +27611,6 @@
     "rating": 1.5661
    },
    {
-    "team": "Iowa St.",
-    "key": "iowa st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 16,
-    "pVsAverage": 0.6048,
-    "rating": 1.4546
-   },
-   {
     "team": "Oklahoma St.",
     "key": "okla st",
     "confW": 0,
@@ -27627,6 +27618,15 @@
     "remaining": 17,
     "pVsAverage": 0.6261,
     "rating": 1.4953
+   },
+   {
+    "team": "Iowa St.",
+    "key": "iowa st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 16,
+    "pVsAverage": 0.6048,
+    "rating": 1.4546
    },
    {
     "team": "Arizona St.",
