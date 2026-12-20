@@ -10295,6 +10295,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651544": {
+   "date": "2026-12-19",
+   "season": "2026",
+   "home": {
+    "name": "Wake Forest",
+    "seo": "wake-forest",
+    "score": 69,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "West Virginia",
+    "seo": "west-virginia",
+    "score": 83,
+    "winner": true,
+    "rank": 22,
+    "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651620": {
    "date": "2026-12-11",
    "season": "2026",
