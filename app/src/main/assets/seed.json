@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-20T20:44:25Z",
+ "generatedAt": "2026-12-21T07:52:32Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -24902,6 +24902,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Arizona St.",
+   "seo": "arizona-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 69
+  },
+  {
+   "season": "2026-27",
    "team": "Iowa St.",
    "seo": "iowa-st",
    "confW": 0,
@@ -24910,17 +24921,6 @@
    "overallL": 3,
    "nationalRank": null,
    "netRank": 27
-  },
-  {
-   "season": "2026-27",
-   "team": "Arizona St.",
-   "seo": "arizona-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 3,
-   "nationalRank": null,
-   "netRank": 69
   },
   {
    "season": "2026-27",
@@ -27620,15 +27620,6 @@
     "rating": 1.4953
    },
    {
-    "team": "Iowa St.",
-    "key": "iowa st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 16,
-    "pVsAverage": 0.6048,
-    "rating": 1.4546
-   },
-   {
     "team": "Arizona St.",
     "key": "ariz st",
     "confW": 0,
@@ -27636,6 +27627,15 @@
     "remaining": 17,
     "pVsAverage": 0.3028,
     "rating": 0.8857
+   },
+   {
+    "team": "Iowa St.",
+    "key": "iowa st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 16,
+    "pVsAverage": 0.6048,
+    "rating": 1.4546
    },
    {
     "team": "Baylor",
