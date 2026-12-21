@@ -1,184 +1,184 @@
 {
  "sport": "Men's Basketball",
  "title": "DI Men's Basketball: Associated Press",
- "updated": "Through Games DEC. 13, 2026",
+ "updated": "Through Games DEC. 20, 2026",
  "page": 1,
  "pages": 1,
  "data": [
   {
    "RANK": "1",
-   "SCHOOL": "Illinois (49)",
-   "POINTS": "1486",
-   "RECORD": "10-1",
-   "PREVIOUS RANKING": "2"
-  },
-  {
-   "RANK": "2",
-   "SCHOOL": "Texas (8)",
-   "POINTS": "1438",
-   "RECORD": "11-0",
-   "PREVIOUS RANKING": "3"
-  },
-  {
-   "RANK": "3",
-   "SCHOOL": "Houston",
-   "POINTS": "1290",
+   "SCHOOL": "Illinois (51)",
+   "POINTS": "1488",
    "RECORD": "11-1",
    "PREVIOUS RANKING": "1"
   },
   {
+   "RANK": "2",
+   "SCHOOL": "Texas (7)",
+   "POINTS": "1439",
+   "RECORD": "12-0",
+   "PREVIOUS RANKING": "2"
+  },
+  {
+   "RANK": "3",
+   "SCHOOL": "Houston",
+   "POINTS": "1304",
+   "RECORD": "12-1",
+   "PREVIOUS RANKING": "3"
+  },
+  {
    "RANK": "4",
-   "SCHOOL": "Michigan State",
-   "POINTS": "1283",
-   "RECORD": "10-1",
-   "PREVIOUS RANKING": "4"
+   "SCHOOL": "LSU (2)",
+   "POINTS": "1273",
+   "RECORD": "11-0",
+   "PREVIOUS RANKING": "5"
   },
   {
    "RANK": "5",
-   "SCHOOL": "LSU (3)",
-   "POINTS": "1215",
-   "RECORD": "11-0",
-   "PREVIOUS RANKING": "14"
+   "SCHOOL": "Michigan State",
+   "POINTS": "1269",
+   "RECORD": "11-1",
+   "PREVIOUS RANKING": "4"
   },
   {
    "RANK": "6",
    "SCHOOL": "Duke",
-   "POINTS": "1199",
-   "RECORD": "8-2",
+   "POINTS": "1164",
+   "RECORD": "10-2",
    "PREVIOUS RANKING": "6"
   },
   {
    "RANK": "7",
-   "SCHOOL": "Florida",
-   "POINTS": "1082",
-   "RECORD": "9-2",
-   "PREVIOUS RANKING": "9"
-  },
-  {
-   "RANK": "8",
-   "SCHOOL": "Vanderbilt",
-   "POINTS": "1076",
-   "RECORD": "11-0",
+   "SCHOOL": "Virginia",
+   "POINTS": "1066",
+   "RECORD": "12-1",
    "PREVIOUS RANKING": "10"
   },
   {
-   "RANK": "9",
-   "SCHOOL": "UCLA",
-   "POINTS": "979",
-   "RECORD": "10-1",
-   "PREVIOUS RANKING": "12"
-  },
-  {
-   "RANK": "10",
-   "SCHOOL": "Virginia",
-   "POINTS": "971",
-   "RECORD": "11-1",
-   "PREVIOUS RANKING": "11"
-  },
-  {
-   "RANK": "11",
-   "SCHOOL": "Arizona",
-   "POINTS": "893",
-   "RECORD": "9-2",
-   "PREVIOUS RANKING": "13"
-  },
-  {
-   "RANK": "12",
-   "SCHOOL": "Kansas",
-   "POINTS": "845",
-   "RECORD": "9-2",
-   "PREVIOUS RANKING": "5"
-  },
-  {
-   "RANK": "13",
-   "SCHOOL": "Indiana",
-   "POINTS": "777",
+   "RANK": "T8",
+   "SCHOOL": "Vanderbilt",
+   "POINTS": "1056",
    "RECORD": "12-0",
-   "PREVIOUS RANKING": "15"
+   "PREVIOUS RANKING": "8"
   },
   {
-   "RANK": "14",
-   "SCHOOL": "St. John's",
-   "POINTS": "686",
+   "RANK": "T8",
+   "SCHOOL": "Florida",
+   "POINTS": "1056",
    "RECORD": "10-2",
    "PREVIOUS RANKING": "7"
   },
   {
+   "RANK": "10",
+   "SCHOOL": "UCLA",
+   "POINTS": "978",
+   "RECORD": "11-1",
+   "PREVIOUS RANKING": "9"
+  },
+  {
+   "RANK": "11",
+   "SCHOOL": "Arizona",
+   "POINTS": "914",
+   "RECORD": "10-2",
+   "PREVIOUS RANKING": "11"
+  },
+  {
+   "RANK": "12",
+   "SCHOOL": "Kansas",
+   "POINTS": "831",
+   "RECORD": "10-2",
+   "PREVIOUS RANKING": "12"
+  },
+  {
+   "RANK": "13",
+   "SCHOOL": "Indiana",
+   "POINTS": "830",
+   "RECORD": "13-0",
+   "PREVIOUS RANKING": "13"
+  },
+  {
+   "RANK": "14",
+   "SCHOOL": "St. John's",
+   "POINTS": "678",
+   "RECORD": "11-2",
+   "PREVIOUS RANKING": "14"
+  },
+  {
    "RANK": "15",
    "SCHOOL": "Southern Cal",
-   "POINTS": "662",
-   "RECORD": "11-1",
-   "PREVIOUS RANKING": "22"
+   "POINTS": "671",
+   "RECORD": "12-1",
+   "PREVIOUS RANKING": "15"
   },
   {
    "RANK": "16",
-   "SCHOOL": "UConn",
-   "POINTS": "656",
-   "RECORD": "7-3",
-   "PREVIOUS RANKING": "20"
+   "SCHOOL": "Texas Tech",
+   "POINTS": "549",
+   "RECORD": "9-2",
+   "PREVIOUS RANKING": "17"
   },
   {
    "RANK": "17",
-   "SCHOOL": "Texas Tech",
-   "POINTS": "583",
-   "RECORD": "8-2",
-   "PREVIOUS RANKING": "8"
+   "SCHOOL": "Utah State",
+   "POINTS": "535",
+   "RECORD": "11-1",
+   "PREVIOUS RANKING": "18"
   },
   {
    "RANK": "18",
-   "SCHOOL": "Utah State",
-   "POINTS": "463",
-   "RECORD": "10-1",
-   "PREVIOUS RANKING": "25"
+   "SCHOOL": "Miami (FL)",
+   "POINTS": "419",
+   "RECORD": "10-3",
+   "PREVIOUS RANKING": "19"
   },
   {
    "RANK": "19",
-   "SCHOOL": "Miami (FL)",
-   "POINTS": "402",
-   "RECORD": "9-3",
-   "PREVIOUS RANKING": "16"
+   "SCHOOL": "Ole Miss",
+   "POINTS": "404",
+   "RECORD": "11-1",
+   "PREVIOUS RANKING": "20"
   },
   {
    "RANK": "20",
-   "SCHOOL": "Ole Miss",
-   "POINTS": "366",
-   "RECORD": "9-1",
+   "SCHOOL": "Nebraska",
+   "POINTS": "372",
+   "RECORD": "12-1",
    "PREVIOUS RANKING": "21"
   },
   {
    "RANK": "21",
-   "SCHOOL": "Nebraska",
-   "POINTS": "344",
-   "RECORD": "10-1",
-   "PREVIOUS RANKING": "24"
+   "SCHOOL": "UConn",
+   "POINTS": "330",
+   "RECORD": "8-4",
+   "PREVIOUS RANKING": "16"
   },
   {
    "RANK": "22",
    "SCHOOL": "West Virginia",
-   "POINTS": "188",
-   "RECORD": "9-2",
-   "PREVIOUS RANKING": "NR"
+   "POINTS": "300",
+   "RECORD": "11-2",
+   "PREVIOUS RANKING": "22"
   },
   {
    "RANK": "23",
    "SCHOOL": "Texas A&M",
-   "POINTS": "182",
-   "RECORD": "10-1",
-   "PREVIOUS RANKING": "NR"
+   "POINTS": "217",
+   "RECORD": "11-1",
+   "PREVIOUS RANKING": "23"
   },
   {
    "RANK": "24",
-   "SCHOOL": "BYU",
-   "POINTS": "97",
-   "RECORD": "9-2",
-   "PREVIOUS RANKING": "19"
+   "SCHOOL": "Tennessee",
+   "POINTS": "74",
+   "RECORD": "10-3",
+   "PREVIOUS RANKING": "25"
   },
   {
    "RANK": "25",
-   "SCHOOL": "Tennessee",
-   "POINTS": "57",
-   "RECORD": "8-3",
-   "PREVIOUS RANKING": "17"
+   "SCHOOL": "Kentucky",
+   "POINTS": "65",
+   "RECORD": "9-3",
+   "PREVIOUS RANKING": "NR"
   }
  ]
 }
