@@ -11771,6 +11771,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653461": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Baylor",
+    "seo": "baylor",
+    "score": 83,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Ozarks (MO)",
+    "seo": "ozarks-mo",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653618": {
    "date": "2026-11-10",
    "season": "2026",

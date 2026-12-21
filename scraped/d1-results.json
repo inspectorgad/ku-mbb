@@ -9393,6 +9393,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650579": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Air Force",
+    "seo": "air-force",
+    "score": 111,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Eastern Ky.",
+    "seo": "eastern-ky",
+    "score": 95,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650581": {
    "date": "2026-11-25",
    "season": "2026",
@@ -19315,6 +19337,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652428": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "UAB",
+    "seo": "uab",
+    "score": 65,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "UNC Asheville",
+    "seo": "unc-asheville",
+    "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652429": {
    "date": "2026-11-04",
    "season": "2026",
@@ -20474,6 +20518,28 @@
     "name": "SIUE",
     "seo": "siu-edwardsville",
     "score": 70,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6652546": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Kansas City",
+    "seo": "umkc",
+    "score": 64,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "SIUE",
+    "seo": "siu-edwardsville",
+    "score": 60,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -26091,6 +26157,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653185": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Michigan",
+    "seo": "michigan",
+    "score": 106,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Detroit Mercy",
+    "seo": "detroit",
+    "score": 74,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653188": {
    "date": "2026-12-02",
    "season": "2026",
@@ -28269,6 +28357,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653461": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Baylor",
+    "seo": "baylor",
+    "score": 83,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Ozarks (MO)",
+    "seo": "ozarks-mo",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653462": {
    "date": "2026-11-07",
    "season": "2026",
@@ -29606,6 +29716,28 @@
     "score": 80,
     "winner": true,
     "rank": 18,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653572": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "San Francisco",
+    "seo": "san-francisco",
+    "score": 48,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Tulsa",
+    "seo": "tulsa",
+    "score": 77,
+    "winner": true,
+    "rank": null,
     "inConference": false
    },
    "conferenceGame": false,
@@ -46919,6 +47051,28 @@
     "seo": "newman",
     "score": 62,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655547": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Missouri St.",
+    "seo": "missouri-st",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "UIC",
+    "seo": "ill-chicago",
+    "score": 71,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
