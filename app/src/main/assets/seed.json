@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-21T23:49:29Z",
+ "generatedAt": "2026-12-22T02:52:10Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -24840,7 +24840,7 @@
    "seo": "west-virginia",
    "confW": 0,
    "confL": 0,
-   "overallW": 11,
+   "overallW": 12,
    "overallL": 2,
    "nationalRank": 22,
    "netRank": 8
@@ -24869,17 +24869,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Texas Tech",
-   "seo": "texas-tech",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 2,
-   "nationalRank": 16,
-   "netRank": 14
-  },
-  {
-   "season": "2026-27",
    "team": "BYU",
    "seo": "byu",
    "confW": 0,
@@ -24888,6 +24877,17 @@
    "overallL": 3,
    "nationalRank": null,
    "netRank": 24
+  },
+  {
+   "season": "2026-27",
+   "team": "Iowa St.",
+   "seo": "iowa-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 10,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 29
   },
   {
    "season": "2026-27",
@@ -24924,14 +24924,14 @@
   },
   {
    "season": "2026-27",
-   "team": "Iowa St.",
-   "seo": "iowa-st",
+   "team": "Texas Tech",
+   "seo": "texas-tech",
    "confW": 0,
    "confL": 0,
    "overallW": 9,
    "overallL": 3,
-   "nationalRank": null,
-   "netRank": 29
+   "nationalRank": 16,
+   "netRank": 14
   },
   {
    "season": "2026-27",
@@ -27593,15 +27593,6 @@
     "rating": 1.9873
    },
    {
-    "team": "Texas Tech",
-    "key": "texas tech",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.7532,
-    "rating": 1.773
-   },
-   {
     "team": "BYU",
     "key": "byu",
     "confW": 0,
@@ -27609,6 +27600,15 @@
     "remaining": 17,
     "pVsAverage": 0.6338,
     "rating": 1.5166
+   },
+   {
+    "team": "Iowa St.",
+    "key": "iowa st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 16,
+    "pVsAverage": 0.5807,
+    "rating": 1.4161
    },
    {
     "team": "Oklahoma St.",
@@ -27638,13 +27638,13 @@
     "rating": 1.2957
    },
    {
-    "team": "Iowa St.",
-    "key": "iowa st",
+    "team": "Texas Tech",
+    "key": "texas tech",
     "confW": 0,
     "confL": 0,
-    "remaining": 16,
-    "pVsAverage": 0.5807,
-    "rating": 1.4161
+    "remaining": 17,
+    "pVsAverage": 0.7532,
+    "rating": 1.773
    },
    {
     "team": "UCF",
