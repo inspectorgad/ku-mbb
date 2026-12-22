@@ -10767,6 +10767,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651913": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "UCF",
+    "seo": "ucf",
+    "score": 83,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Towson",
+    "seo": "towson",
+    "score": 48,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651939": {
    "date": "2026-11-03",
    "season": "2026",
