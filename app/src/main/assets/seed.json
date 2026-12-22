@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-22T02:52:10Z",
+ "generatedAt": "2026-12-22T07:57:02Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -24851,7 +24851,7 @@
    "seo": "arizona",
    "confW": 0,
    "confL": 0,
-   "overallW": 10,
+   "overallW": 11,
    "overallL": 2,
    "nationalRank": 11,
    "netRank": 10
@@ -24935,6 +24935,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Kansas St.",
+   "seo": "kansas-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 7,
+   "overallL": 6,
+   "nationalRank": null,
+   "netRank": 149
+  },
+  {
+   "season": "2026-27",
    "team": "UCF",
    "seo": "ucf",
    "confW": 0,
@@ -24954,17 +24965,6 @@
    "overallL": 6,
    "nationalRank": null,
    "netRank": 90
-  },
-  {
-   "season": "2026-27",
-   "team": "Kansas St.",
-   "seo": "kansas-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 6,
-   "overallL": 6,
-   "nationalRank": null,
-   "netRank": 149
   },
   {
    "season": "2026-27",
@@ -27647,6 +27647,15 @@
     "rating": 1.773
    },
    {
+    "team": "Kansas St.",
+    "key": "kansas st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 16,
+    "pVsAverage": 0.0921,
+    "rating": 0.2355
+   },
+   {
     "team": "UCF",
     "key": "ucf",
     "confW": 0,
@@ -27663,15 +27672,6 @@
     "remaining": 17,
     "pVsAverage": 0.2169,
     "rating": 0.6891
-   },
-   {
-    "team": "Kansas St.",
-    "key": "kansas st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 16,
-    "pVsAverage": 0.0921,
-    "rating": 0.2355
    },
    {
     "team": "Utah",
