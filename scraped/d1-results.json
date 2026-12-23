@@ -50183,6 +50183,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655618": {
+   "date": "2026-12-23",
+   "season": "2026",
+   "home": {
+    "name": "Robert Morris",
+    "seo": "robert-morris",
+    "score": 74,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Ohio",
+    "seo": "ohio",
+    "score": 92,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655630": {
    "date": "2026-11-05",
    "season": "2026",
@@ -56556,6 +56578,28 @@
     "name": "UMBC",
     "seo": "umbc",
     "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6656346": {
+   "date": "2026-12-23",
+   "season": "2026",
+   "home": {
+    "name": "Wagner",
+    "seo": "wagner",
+    "score": 71,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "NJIT",
+    "seo": "njit",
+    "score": 69,
     "winner": false,
     "rank": null,
     "inConference": false
