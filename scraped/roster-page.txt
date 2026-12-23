@@ -6,15 +6,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Men's Basketball versus Villanova on November 27, 2026 , Win , 65, to, 50
-Final
-Nov 27
-Men's Basketball
-65
-vs Villanova
-50
-Story Recap
-Boxscore
 Completed Event: Men's Basketball versus Northern Iowa on December 1, 2026 , Win , 80, to, 57
 Final
 Dec 1
@@ -50,14 +41,13 @@ Men's Basketball
 vs Ohio State
 82
 Boxscore
-Upcoming Event: Men's Basketball versus Indiana State on December 22, 2026 at 5 p.m.. CT
-Tue. 12/22/26
--
-5 p.m.. CT
+Completed Event: Men's Basketball versus Indiana State on December 22, 2026 , Win , 91, to, 61
+Final
+Dec 22
 Men's Basketball
+91
 vs Indiana State
-Audio
-Stats
+61
 Upcoming Event: Men's Basketball versus LSU New Orleans on December 29, 2026 at 7 p.m. CT
 Tue. 12/29/26
 -
@@ -87,6 +77,14 @@ Sat. 01/09/27
 12 p.m. CT
 Men's Basketball
 at BYU
+Audio
+Stats
+Upcoming Event: Men's Basketball versus Colorado on January 13, 2027 at 8 p.m. CT
+Wed. 01/13/27
+-
+8 p.m. CT
+Men's Basketball
+vs Colorado
 Audio
 Stats
 MENU

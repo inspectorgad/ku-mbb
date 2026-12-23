@@ -206,8 +206,8 @@
   "time": "17:00",
   "tv": "ESPN2",
   "event": null,
-  "teamScore": null,
-  "opponentScore": null
+  "teamScore": 91,
+  "opponentScore": 61
  },
  {
   "date": "2026-12-29",

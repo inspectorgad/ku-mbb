@@ -218,7 +218,8 @@
   "2026-12-19": true,
   "2026-12-20": true,
   "2026-12-21": true,
-  "2026-12-22": true
+  "2026-12-22": true,
+  "2026-12-23": true
  },
  "games": {
   "6501504": {
@@ -496,10 +497,10 @@
   },
   "6653265": {
    "date": "2026-12-22",
-   "final": false,
+   "final": true,
    "home": "Kansas",
    "away": "Indiana St.",
-   "boxscored": false
+   "boxscored": true
   },
   "6655107": {
    "date": "2026-11-02",
@@ -11885,6 +11886,28 @@
     "winner": false,
     "rank": null,
     "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653265": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 91,
+    "winner": true,
+    "rank": 12,
+    "inConference": true
+   },
+   "away": {
+    "name": "Indiana St.",
+    "seo": "indiana-st",
+    "score": 61,
+    "winner": false,
+    "rank": null,
+    "inConference": false
    },
    "conferenceGame": false,
    "bracket": false
