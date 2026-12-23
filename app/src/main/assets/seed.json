@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-23T12:39:22Z",
+ "generatedAt": "2026-12-23T16:54:38Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -25934,7 +25934,7 @@
  "opponentRosters": [
   {
    "team": "ariz",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "RJ Godfrey",
@@ -26084,7 +26084,7 @@
   },
   {
    "team": "ariz st",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "JRob Croy",
@@ -26216,7 +26216,7 @@
   },
   {
    "team": "baylor",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Elijah Williams",
@@ -26357,7 +26357,7 @@
   },
   {
    "team": "cincinnati",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Trevian Carson",
@@ -26507,7 +26507,7 @@
   },
   {
    "team": "colo",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Ian Inman",
@@ -26657,7 +26657,7 @@
   },
   {
    "team": "houston",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Kordel Jefferson",
@@ -26789,7 +26789,7 @@
   },
   {
    "team": "iowa st",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Tre Singleton",
@@ -26930,7 +26930,7 @@
   },
   {
    "team": "kansas st",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Jaylen Alexander",
@@ -27062,7 +27062,7 @@
   },
   {
    "team": "okla st",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Kanye Clary",
@@ -27203,7 +27203,7 @@
   },
   {
    "team": "south dakota st",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Trey Buchanan",
@@ -27344,7 +27344,7 @@
   },
   {
    "team": "tcu",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Trent Lincoln",
@@ -27494,7 +27494,7 @@
   },
   {
    "team": "texas tech",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "DaKari Spear",
@@ -27626,7 +27626,7 @@
   },
   {
    "team": "ucf",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Cayden Vasko",
@@ -27776,7 +27776,7 @@
   },
   {
    "team": "utah",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Styles Clemmons",
@@ -27926,7 +27926,7 @@
   },
   {
    "team": "west va",
-   "fetchedAt": "2026-12-16",
+   "fetchedAt": "2026-12-23",
    "players": [
     {
      "name": "Brenen Lorient",
