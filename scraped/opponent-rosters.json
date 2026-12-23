@@ -1,7 +1,7 @@
 {
  "arizona st": {
   "url": "https://thesundevils.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:18:27.584Z",
+  "fetchedAt": "2026-12-23T16:52:26.979Z",
   "parserVersion": 2,
   "players": [
    {
@@ -134,7 +134,7 @@
  },
  "arizona": {
   "url": "https://arizonawildcats.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:18:36.550Z",
+  "fetchedAt": "2026-12-23T16:52:36.344Z",
   "parserVersion": 2,
   "players": [
    {
@@ -285,7 +285,7 @@
  },
  "baylor": {
   "url": "https://baylorbears.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:18:45.785Z",
+  "fetchedAt": "2026-12-23T16:52:45.925Z",
   "parserVersion": 2,
   "players": [
    {
@@ -432,7 +432,7 @@
  },
  "cincinnati": {
   "url": "https://gobearcats.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:18:54.926Z",
+  "fetchedAt": "2026-12-23T16:52:54.934Z",
   "parserVersion": 2,
   "players": [
    {
@@ -583,7 +583,7 @@
  },
  "colorado": {
   "url": "https://cubuffs.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:19:04.346Z",
+  "fetchedAt": "2026-12-23T16:53:04.599Z",
   "parserVersion": 2,
   "players": [
    {
@@ -734,7 +734,7 @@
  },
  "houston": {
   "url": "https://uhcougars.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:19:13.895Z",
+  "fetchedAt": "2026-12-23T16:53:14.287Z",
   "parserVersion": 2,
   "players": [
    {
@@ -867,7 +867,7 @@
  },
  "iowa st": {
   "url": "https://cyclones.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:19:23.263Z",
+  "fetchedAt": "2026-12-23T16:53:23.486Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1009,7 +1009,7 @@
  },
  "kansas st": {
   "url": "https://kstatesports.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:19:32.685Z",
+  "fetchedAt": "2026-12-23T16:53:33.245Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1142,7 +1142,7 @@
  },
  "oklahoma st": {
   "url": "https://okstate.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:19:41.839Z",
+  "fetchedAt": "2026-12-23T16:53:42.759Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1284,7 +1284,7 @@
  },
  "south dakota st": {
   "url": "https://gojacks.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:19:51.262Z",
+  "fetchedAt": "2026-12-23T16:53:52.122Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1426,7 +1426,7 @@
  },
  "tcu": {
   "url": "https://gofrogs.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:20:00.614Z",
+  "fetchedAt": "2026-12-23T16:54:01.612Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1577,7 +1577,7 @@
  },
  "texas tech": {
   "url": "https://texastech.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:20:10.277Z",
+  "fetchedAt": "2026-12-23T16:54:11.255Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1710,7 +1710,7 @@
  },
  "ucf": {
   "url": "https://ucfknights.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:20:19.805Z",
+  "fetchedAt": "2026-12-23T16:54:20.013Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1861,7 +1861,7 @@
  },
  "utah": {
   "url": "https://utahutes.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:20:29.143Z",
+  "fetchedAt": "2026-12-23T16:54:29.527Z",
   "parserVersion": 2,
   "players": [
    {
@@ -2012,7 +2012,7 @@
  },
  "west virginia": {
   "url": "https://wvusports.com/sports/mens-basketball/roster",
-  "fetchedAt": "2026-12-16T16:20:38.239Z",
+  "fetchedAt": "2026-12-23T16:54:38.705Z",
   "parserVersion": 2,
   "players": [
    {
