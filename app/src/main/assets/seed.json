@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-23T01:09:11Z",
+ "generatedAt": "2026-12-23T07:50:18Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -25341,7 +25341,7 @@
    "seo": "tcu",
    "confW": 1,
    "confL": 0,
-   "overallW": 10,
+   "overallW": 11,
    "overallL": 2,
    "nationalRank": null,
    "netRank": 35
@@ -25508,6 +25508,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Cincinnati",
+   "seo": "cincinnati",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 12,
+   "overallL": 1,
+   "nationalRank": null,
+   "netRank": 30
+  },
+  {
+   "season": "2026-27",
    "team": "Houston",
    "seo": "houston",
    "confW": 0,
@@ -25516,17 +25527,6 @@
    "overallL": 1,
    "nationalRank": 3,
    "netRank": 2
-  },
-  {
-   "season": "2026-27",
-   "team": "Cincinnati",
-   "seo": "cincinnati",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 11,
-   "overallL": 1,
-   "nationalRank": null,
-   "netRank": 30
   },
   {
    "season": "2026-27",
@@ -25567,7 +25567,7 @@
    "seo": "byu",
    "confW": 0,
    "confL": 0,
-   "overallW": 10,
+   "overallW": 11,
    "overallL": 3,
    "nationalRank": null,
    "netRank": 25
@@ -25666,7 +25666,7 @@
    "seo": "utah",
    "confW": 0,
    "confL": 0,
-   "overallW": 6,
+   "overallW": 7,
    "overallL": 6,
    "nationalRank": null,
    "netRank": 227
@@ -28243,15 +28243,6 @@
     "rating": 1.3118
    },
    {
-    "team": "Houston",
-    "key": "houston",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.9025,
-    "rating": 2.2765
-   },
-   {
     "team": "Cincinnati",
     "key": "cincinnati",
     "confW": 0,
@@ -28259,6 +28250,15 @@
     "remaining": 17,
     "pVsAverage": 0.5694,
     "rating": 1.3977
+   },
+   {
+    "team": "Houston",
+    "key": "houston",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.9025,
+    "rating": 2.2765
    },
    {
     "team": "West Virginia",
