@@ -8758,6 +8758,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650410": {
+   "date": "2026-12-23",
+   "season": "2026",
+   "home": {
+    "name": "Dayton",
+    "seo": "dayton",
+    "score": 71,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Southeastern La.",
+    "seo": "southeastern-la",
+    "score": 54,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650446": {
    "date": "2026-11-05",
    "season": "2026",
@@ -22772,6 +22794,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652654": {
+   "date": "2026-12-23",
+   "season": "2026",
+   "home": {
+    "name": "Seton Hall",
+    "seo": "seton-hall",
+    "score": 68,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "St. John's (NY)",
+    "seo": "st-johns-ny",
+    "score": 75,
+    "winner": true,
+    "rank": 14,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652663": {
    "date": "2026-11-27",
    "season": "2026",
@@ -32892,6 +32936,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653740": {
+   "date": "2026-12-23",
+   "season": "2026",
+   "home": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 72,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Idaho",
+    "seo": "idaho",
+    "score": 60,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653750": {
    "date": "2026-11-06",
    "season": "2026",
@@ -41223,6 +41289,28 @@
     "name": "Old Dominion",
     "seo": "old-dominion",
     "score": 75,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6654669": {
+   "date": "2026-12-23",
+   "season": "2026",
+   "home": {
+    "name": "Marshall",
+    "seo": "marshall",
+    "score": 105,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "West Va. Tech",
+    "seo": "west-va-tech",
+    "score": 60,
     "winner": false,
     "rank": null,
     "inConference": false

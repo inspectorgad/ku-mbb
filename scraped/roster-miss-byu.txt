@@ -1,26 +1,6 @@
 SKIP TO MAIN CONTENT
 Sport
 Men's Basketball
-THU, MAR 19
-/
-FINAL
-BYU Cougars
-71
-Texas
-79
-Neutral
-Men's Basketball
-Links
-FRI, OCT 16
-/
-FINAL
-Nebraska
-61
-BYU Cougars
-72
-HOME
-Men's Basketball
-Links
 SAT, OCT 24
 /
 FINAL
@@ -153,17 +133,21 @@ Men's Basketball
 Links
 SAT, DEC 19
 /
-8:00 PM MST
+FINAL
 BYU Cougars
+69
 San Diego State
+70
 Neutral
 Men's Basketball
 Links
 TUE, DEC 22
 /
-7:00 PM MST
+FINAL
 La Salle
+49
 BYU Cougars
+78
 HOME
 Men's Basketball
 Links
@@ -271,6 +255,22 @@ Colorado
 Away
 Men's Basketball
 Links
+SAT, FEB 20
+/
+12:00 PM MST
+TCU
+BYU Cougars
+HOME
+Men's Basketball
+Links
+MON, FEB 22
+/
+7:00 PM MST
+No. 11 Arizona
+BYU Cougars
+HOME
+Men's Basketball
+Links
 Teams
 Tickets
 Athletics
@@ -295,7 +295,7 @@ Media Info
 Recruiting
 Gen AIPI FB+MBB Menu
 Opens in a new window
-MBB vs La Salle
+MBB vs Cincinati & Kansas
 Opens in a new window
 MEN'S BASKETBALL 2026-2027
 ROSTER
