@@ -33182,6 +33182,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653758": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "FGCU",
+    "seo": "fgcu",
+    "score": 78,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Florida Tech",
+    "seo": "florida-tech",
+    "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653772": {
    "date": "2026-11-06",
    "season": "2026",
@@ -42092,6 +42114,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6654751": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Southern U.",
+    "seo": "southern-u",
+    "score": 89,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Southern-N.O.",
+    "seo": "southern-no",
+    "score": 67,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6654766": {
    "date": "2026-12-18",
    "season": "2026",
@@ -43955,6 +43999,28 @@
     "name": "Baptist U. (FL)",
     "seo": "",
     "score": 43,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6654959": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Jacksonville",
+    "seo": "jacksonville",
+    "score": 102,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Fort Lauderdale",
+    "seo": "fort-lauderdale",
+    "score": 60,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -46155,6 +46221,28 @@
     "name": "N.C. Central",
     "seo": "nc-central",
     "score": 42,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655197": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "N.C. Central",
+    "seo": "nc-central",
+    "score": 98,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Truett-McConnell",
+    "seo": "truett-mcconnell",
+    "score": 65,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -53708,6 +53796,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655977": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Grambling",
+    "seo": "grambling",
+    "score": 77,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Biblical Stud. (TX)",
+    "seo": "biblical-stud-tx",
+    "score": 70,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655989": {
    "date": "2026-11-05",
    "season": "2026",
@@ -54368,6 +54478,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6656055": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "St. Bonaventure",
+    "seo": "st-bonaventure",
+    "score": 88,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Roberts Wesleyan",
+    "seo": "roberts-wesleyan",
+    "score": 41,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6656059": {
    "date": "2026-11-21",
    "season": "2026",
@@ -54911,6 +55043,28 @@
     "name": "Toccoa Falls",
     "seo": "toccoa-falls",
     "score": 58,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6656107": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Winthrop",
+    "seo": "winthrop",
+    "score": 104,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Morris",
+    "seo": "morris",
+    "score": 84,
     "winner": false,
     "rank": null,
     "inConference": false
