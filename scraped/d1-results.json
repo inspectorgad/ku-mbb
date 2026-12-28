@@ -18640,6 +18640,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652202": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Drexel",
+    "seo": "drexel",
+    "score": 121,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Cairn",
+    "seo": "cairn",
+    "score": 48,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652235": {
    "date": "2026-12-01",
    "season": "2026",
@@ -29919,6 +29941,28 @@
     "name": "Justice U.",
     "seo": "justice-col",
     "score": 52,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653449": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Fla. Atlantic",
+    "seo": "fla-atlantic",
+    "score": 109,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "St. Thomas (FL)",
+    "seo": "st-thomas-fl",
+    "score": 61,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -48289,6 +48333,28 @@
     "name": "FDU",
     "seo": "fdu",
     "score": 88,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655404": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "FDU",
+    "seo": "fdu",
+    "score": 89,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Manhattanville",
+    "seo": "manhattanville",
+    "score": 46,
     "winner": false,
     "rank": null,
     "inConference": false
