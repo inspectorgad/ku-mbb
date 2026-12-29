@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-24T07:52:12Z",
+ "generatedAt": "2026-12-29T04:05:29Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -25607,6 +25607,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Texas Tech",
+   "seo": "texas-tech",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 10,
+   "overallL": 3,
+   "nationalRank": 16,
+   "netRank": 20
+  },
+  {
+   "season": "2026-27",
    "team": "Baylor",
    "seo": "baylor",
    "confW": 0,
@@ -25615,17 +25626,6 @@
    "overallL": 3,
    "nationalRank": null,
    "netRank": 36
-  },
-  {
-   "season": "2026-27",
-   "team": "Texas Tech",
-   "seo": "texas-tech",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 3,
-   "nationalRank": 16,
-   "netRank": 20
   },
   {
    "season": "2026-27",
@@ -28315,15 +28315,6 @@
     "rating": 1.5166
    },
    {
-    "team": "Baylor",
-    "key": "baylor",
-    "confW": 0,
-    "confL": 1,
-    "remaining": 15,
-    "pVsAverage": 0.5096,
-    "rating": 1.2957
-   },
-   {
     "team": "Texas Tech",
     "key": "texas tech",
     "confW": 0,
@@ -28331,6 +28322,15 @@
     "remaining": 17,
     "pVsAverage": 0.7389,
     "rating": 1.7484
+   },
+   {
+    "team": "Baylor",
+    "key": "baylor",
+    "confW": 0,
+    "confL": 1,
+    "remaining": 15,
+    "pVsAverage": 0.5096,
+    "rating": 1.2957
    },
    {
     "team": "UCF",
