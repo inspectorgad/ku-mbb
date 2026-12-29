@@ -10561,6 +10561,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651520": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Arizona",
+    "seo": "arizona",
+    "score": 91,
+    "winner": true,
+    "rank": 11,
+    "inConference": true
+   },
+   "away": {
+    "name": "UIW",
+    "seo": "uiw",
+    "score": 61,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651544": {
    "date": "2026-12-19",
    "season": "2026",

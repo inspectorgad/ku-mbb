@@ -15473,6 +15473,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651520": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Arizona",
+    "seo": "arizona",
+    "score": 91,
+    "winner": true,
+    "rank": 11,
+    "inConference": true
+   },
+   "away": {
+    "name": "UIW",
+    "seo": "uiw",
+    "score": 61,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651526": {
    "date": "2026-11-02",
    "season": "2026",
@@ -52147,6 +52169,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655736": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Washington",
+    "seo": "washington",
+    "score": 85,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Cornell",
+    "seo": "cornell",
+    "score": 64,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655741": {
    "date": "2026-11-23",
    "season": "2026",
@@ -60632,6 +60676,28 @@
     "name": "Southern Va.",
     "seo": "southern-va",
     "score": 46,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6666064": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "UC Davis",
+    "seo": "uc-davis",
+    "score": 103,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Pacific Union",
+    "seo": "pacific-union",
+    "score": 49,
     "winner": false,
     "rank": null,
     "inConference": false
