@@ -13289,6 +13289,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655541": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Texas Tech",
+    "seo": "texas-tech",
+    "score": 93,
+    "winner": true,
+    "rank": 16,
+    "inConference": true
+   },
+   "away": {
+    "name": "Mississippi Val.",
+    "seo": "mississippi-val",
+    "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655832": {
    "date": "2026-11-08",
    "season": "2026",
