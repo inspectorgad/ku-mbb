@@ -1481,6 +1481,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649115": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "NJIT",
+    "seo": "njit",
+    "score": 102,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Saint Elizabeth",
+    "seo": "st-elizabeth",
+    "score": 70,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649117": {
    "date": "2026-11-03",
    "season": "2026",
@@ -6233,6 +6255,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649950": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Central Mich.",
+    "seo": "central-mich",
+    "score": 92,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Mich.-Dearborn",
+    "seo": "michigan-dearborn",
+    "score": 75,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649986": {
    "date": "2026-11-02",
    "season": "2026",
@@ -8229,6 +8273,28 @@
     "seo": "sacred-heart",
     "score": 63,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650294": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Dartmouth",
+    "seo": "dartmouth",
+    "score": 47,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Stonehill",
+    "seo": "stonehill",
+    "score": 55,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
@@ -22689,6 +22755,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652621": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Houston",
+    "seo": "houston",
+    "score": 95,
+    "winner": true,
+    "rank": 3,
+    "inConference": true
+   },
+   "away": {
+    "name": "A&M-Corpus Christi",
+    "seo": "am-corpus-chris",
+    "score": 58,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652623": {
    "date": "2026-12-08",
    "season": "2026",
@@ -31922,6 +32010,28 @@
     "name": "Western Ill.",
     "seo": "western-ill",
     "score": 65,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653582": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Oklahoma St.",
+    "seo": "oklahoma-st",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Houston Christian",
+    "seo": "houston-christian",
+    "score": 52,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -46097,6 +46207,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655142": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "UNC Asheville",
+    "seo": "unc-asheville",
+    "score": 111,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Spartanburg Meth.",
+    "seo": "spartanburg-meth",
+    "score": 48,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655143": {
    "date": "2026-11-14",
    "season": "2026",
@@ -51129,6 +51261,28 @@
     "seo": "ohio",
     "score": 92,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655619": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Ohio",
+    "seo": "ohio",
+    "score": 109,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Bry. & Strat. (OH) USCAA",
+    "seo": "",
+    "score": 63,
+    "winner": false,
     "rank": null,
     "inConference": false
    },

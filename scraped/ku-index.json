@@ -11463,6 +11463,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652621": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Houston",
+    "seo": "houston",
+    "score": 95,
+    "winner": true,
+    "rank": 3,
+    "inConference": true
+   },
+   "away": {
+    "name": "A&M-Corpus Christi",
+    "seo": "am-corpus-chris",
+    "score": 58,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652623": {
    "date": "2026-12-08",
    "season": "2026",
@@ -12028,6 +12050,28 @@
     "name": "Ozarks (MO)",
     "seo": "ozarks-mo",
     "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653582": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Oklahoma St.",
+    "seo": "oklahoma-st",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Houston Christian",
+    "seo": "houston-christian",
+    "score": 52,
     "winner": false,
     "rank": null,
     "inConference": false
