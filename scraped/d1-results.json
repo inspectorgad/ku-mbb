@@ -25131,6 +25131,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652869": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Clemson",
+    "seo": "clemson",
+    "score": 65,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Virginia",
+    "seo": "virginia",
+    "score": 74,
+    "winner": true,
+    "rank": 7,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652870": {
    "date": "2026-11-10",
    "season": "2026",
@@ -28314,6 +28336,28 @@
     "name": "Delaware",
     "seo": "delaware",
     "score": 94,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653230": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Delaware",
+    "seo": "delaware",
+    "score": 77,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Georgian Court",
+    "seo": "georgian-court",
+    "score": 56,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -49287,6 +49331,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655446": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Bryant",
+    "seo": "bryant",
+    "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Harvard",
+    "seo": "harvard",
+    "score": 75,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655464": {
    "date": "2026-11-02",
    "season": "2026",
@@ -58432,6 +58498,28 @@
     "name": "Fisher",
     "seo": "fisher",
     "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6660600": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "UMass Lowell",
+    "seo": "umass-lowell",
+    "score": 85,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Emerson",
+    "seo": "emerson",
+    "score": 52,
     "winner": false,
     "rank": null,
     "inConference": false
