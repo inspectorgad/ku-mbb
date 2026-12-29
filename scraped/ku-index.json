@@ -224,7 +224,8 @@
   "2026-12-25": true,
   "2026-12-26": true,
   "2026-12-27": true,
-  "2026-12-28": true
+  "2026-12-28": true,
+  "2026-12-29": true
  },
  "games": {
   "6501504": {
@@ -499,6 +500,13 @@
    "home": "Kansas",
    "away": "UNI",
    "boxscored": true
+  },
+  "6652953": {
+   "date": "2026-12-29",
+   "final": false,
+   "home": "Kansas",
+   "away": "LSU New Orleans ",
+   "boxscored": false
   },
   "6653265": {
    "date": "2026-12-22",

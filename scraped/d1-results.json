@@ -223,7 +223,8 @@
   "2026-12-25": true,
   "2026-12-26": true,
   "2026-12-27": true,
-  "2026-12-28": true
+  "2026-12-28": true,
+  "2026-12-29": true
  },
  "games": {
   "6648870": {
@@ -21236,6 +21237,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652492": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "UNCW",
+    "seo": "unc-wilmington",
+    "score": 101,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Columbia (SC)",
+    "seo": "columbia-college",
+    "score": 54,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652508": {
    "date": "2026-11-02",
    "season": "2026",
@@ -22989,6 +23012,28 @@
     "name": "Tennessee Tech",
     "seo": "tennessee-tech",
     "score": 66,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6652681": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Towson",
+    "seo": "towson",
+    "score": 72,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Johns Hopkins",
+    "seo": "johns-hopkins",
+    "score": 68,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -28863,6 +28908,28 @@
     "name": "Longwood",
     "seo": "longwood",
     "score": 74,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653317": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Longwood",
+    "seo": "longwood",
+    "score": 109,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Lynchburg",
+    "seo": "lynchburg",
+    "score": 49,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -37186,6 +37253,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6654177": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Portland",
+    "seo": "portland",
+    "score": 119,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Evergreen St.",
+    "seo": "evergreen-state",
+    "score": 78,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6654178": {
    "date": "2026-12-21",
    "season": "2026",
@@ -44219,6 +44308,28 @@
     "name": "Apprentice",
     "seo": "apprentice",
     "score": 66,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6654974": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Old Dominion",
+    "seo": "old-dominion",
+    "score": 84,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Charleston So.",
+    "seo": "charleston-so",
+    "score": 83,
     "winner": false,
     "rank": null,
     "inConference": false
