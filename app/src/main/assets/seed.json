@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-29T04:05:29Z",
+ "generatedAt": "2026-12-29T08:49:47Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -25530,6 +25530,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Arizona",
+   "seo": "arizona",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 12,
+   "overallL": 2,
+   "nationalRank": 11,
+   "netRank": 6
+  },
+  {
+   "season": "2026-27",
    "team": "West Virginia",
    "seo": "west-virginia",
    "confW": 0,
@@ -25538,17 +25549,6 @@
    "overallL": 2,
    "nationalRank": 22,
    "netRank": 11
-  },
-  {
-   "season": "2026-27",
-   "team": "Arizona",
-   "seo": "arizona",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 11,
-   "overallL": 2,
-   "nationalRank": 11,
-   "netRank": 6
   },
   {
    "season": "2026-27",
@@ -28261,15 +28261,6 @@
     "rating": 2.2784
    },
    {
-    "team": "West Virginia",
-    "key": "west va",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.6578,
-    "rating": 1.5736
-   },
-   {
     "team": "Arizona",
     "key": "ariz",
     "confW": 0,
@@ -28277,6 +28268,15 @@
     "remaining": 17,
     "pVsAverage": 0.8331,
     "rating": 2.0046
+   },
+   {
+    "team": "West Virginia",
+    "key": "west va",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.6578,
+    "rating": 1.5736
    },
    {
     "team": "BYU",
