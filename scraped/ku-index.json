@@ -9748,6 +9748,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650354": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Utah",
+    "seo": "utah",
+    "score": 95,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Air Force",
+    "seo": "air-force",
+    "score": 98,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650631": {
    "date": "2026-11-10",
    "season": "2026",
@@ -12256,6 +12278,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653623": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Kansas St.",
+    "seo": "kansas-st",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Omaha",
+    "seo": "neb-omaha",
+    "score": 59,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653731": {
    "date": "2026-11-02",
    "season": "2026",
@@ -12469,6 +12513,28 @@
     "name": "Idaho",
     "seo": "idaho",
     "score": 60,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653741": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 92,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Southern Ill.",
+    "seo": "southern-ill",
+    "score": 71,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -12778,6 +12844,28 @@
     "seo": "central-ark",
     "score": 72,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6654727": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Colorado",
+    "seo": "colorado",
+    "score": 73,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Denver",
+    "seo": "denver",
+    "score": 66,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -13349,6 +13437,28 @@
     "name": "Northern Ariz.",
     "seo": "northern-ariz",
     "score": 52,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655376": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Iowa St.",
+    "seo": "iowa-st",
+    "score": 97,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "New Hampshire",
+    "seo": "new-hampshire",
+    "score": 41,
     "winner": false,
     "rank": null,
     "inConference": false
