@@ -504,10 +504,10 @@
   },
   "6652953": {
    "date": "2026-12-29",
-   "final": false,
+   "final": true,
    "home": "Kansas",
    "away": "LSU New Orleans ",
-   "boxscored": false
+   "boxscored": true
   },
   "6653265": {
    "date": "2026-12-22",
@@ -9946,6 +9946,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650697": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "TCU",
+    "seo": "tcu",
+    "score": 78,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Oral Roberts",
+    "seo": "oral-roberts",
+    "score": 67,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650703": {
    "date": "2026-12-06",
    "season": "2026",
@@ -11941,6 +11963,28 @@
     "name": "Northwestern",
     "seo": "northwestern",
     "score": 71,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6652953": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 93,
+    "winner": true,
+    "rank": 12,
+    "inConference": true
+   },
+   "away": {
+    "name": "LSU New Orleans ",
+    "seo": "new-orleans",
+    "score": 58,
     "winner": false,
     "rank": null,
     "inConference": false

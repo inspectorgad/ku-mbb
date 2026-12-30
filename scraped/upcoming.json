@@ -220,8 +220,8 @@
   "time": "19:00",
   "tv": "ESPN2",
   "event": null,
-  "teamScore": null,
-  "opponentScore": null
+  "teamScore": 93,
+  "opponentScore": 58
  },
  {
   "date": "2027-01-02",

@@ -1,20 +1,10 @@
 2026-27 Men's Basketball Roster - University of Kansas
 Skip to main content
-Skip Ad
 Skip Scoreboard
 Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Men's Basketball versus Northern Iowa on December 1, 2026 , Win , 80, to, 57
-Final
-Dec 1
-Men's Basketball
-80
-vs Northern Iowa
-57
-Story Recap
-Boxscore
 Completed Event: Men's Basketball versus Missouri on December 6, 2026 , Win , 97, to, 64
 Final
 Dec 6
@@ -50,14 +40,13 @@ vs Indiana State
 61
 Story Recap
 Boxscore
-Upcoming Event: Men's Basketball versus LSU New Orleans on December 29, 2026 at 7 p.m. CT
-Live
+Completed Event: Men's Basketball versus LSU New Orleans on December 29, 2026 , Win , 93, to, 58
+Final
+Dec 29
 Men's Basketball
-59
+93
 vs LSU New Orleans
-28
-Audio
-Stats
+58
 Upcoming Event: Men's Basketball versus West Virginia on January 2, 2027 at 12:30 p.m. CT
 Sat. 01/02/27
 -
@@ -87,6 +76,14 @@ Wed. 01/13/27
 8 p.m. CT
 Men's Basketball
 vs Colorado
+Audio
+Stats
+Upcoming Event: Men's Basketball versus UCF on January 16, 2027 at 1 p.m. CT
+Sat. 01/16/27
+-
+1 p.m. CT
+Men's Basketball
+vs UCF
 Audio
 Stats
 MENU
