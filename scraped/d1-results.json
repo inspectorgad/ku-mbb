@@ -4122,6 +4122,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649558": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Western Caro.",
+    "seo": "western-caro",
+    "score": 73,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Chattanooga",
+    "seo": "chattanooga",
+    "score": 72,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649593": {
    "date": "2026-11-03",
    "season": "2026",

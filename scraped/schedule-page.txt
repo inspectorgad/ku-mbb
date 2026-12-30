@@ -122,10 +122,10 @@ days
 22
 hrs
 hours
-54
+3
 mins
 minutes
-1
+16
 secs
 seconds
 Add To Calendar
