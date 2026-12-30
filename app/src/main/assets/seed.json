@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-29T22:50:45Z",
+ "generatedAt": "2026-12-30T02:13:19Z",
  "team": "Kansas Jayhawks Men's Basketball",
  "players": [
   {
@@ -25508,6 +25508,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Cincinnati",
+   "seo": "cincinnati",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 13,
+   "overallL": 1,
+   "nationalRank": null,
+   "netRank": 34
+  },
+  {
+   "season": "2026-27",
    "team": "Houston",
    "seo": "houston",
    "confW": 0,
@@ -25516,17 +25527,6 @@
    "overallL": 1,
    "nationalRank": 3,
    "netRank": 2
-  },
-  {
-   "season": "2026-27",
-   "team": "Cincinnati",
-   "seo": "cincinnati",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 12,
-   "overallL": 1,
-   "nationalRank": null,
-   "netRank": 34
   },
   {
    "season": "2026-27",
@@ -25596,6 +25596,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Baylor",
+   "seo": "baylor",
+   "confW": 0,
+   "confL": 1,
+   "overallW": 10,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 35
+  },
+  {
+   "season": "2026-27",
    "team": "Iowa St.",
    "seo": "iowa-st",
    "confW": 0,
@@ -25615,17 +25626,6 @@
    "overallL": 3,
    "nationalRank": 16,
    "netRank": 20
-  },
-  {
-   "season": "2026-27",
-   "team": "Baylor",
-   "seo": "baylor",
-   "confW": 0,
-   "confL": 1,
-   "overallW": 9,
-   "overallL": 3,
-   "nationalRank": null,
-   "netRank": 35
   },
   {
    "season": "2026-27",
@@ -28243,15 +28243,6 @@
     "rating": 1.3797
    },
    {
-    "team": "Houston",
-    "key": "houston",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.9019,
-    "rating": 2.2808
-   },
-   {
     "team": "Cincinnati",
     "key": "cincinnati",
     "confW": 0,
@@ -28259,6 +28250,15 @@
     "remaining": 17,
     "pVsAverage": 0.5272,
     "rating": 1.3282
+   },
+   {
+    "team": "Houston",
+    "key": "houston",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.9019,
+    "rating": 2.2808
    },
    {
     "team": "Arizona",
@@ -28306,6 +28306,15 @@
     "rating": 0.9484
    },
    {
+    "team": "Baylor",
+    "key": "baylor",
+    "confW": 0,
+    "confL": 1,
+    "remaining": 15,
+    "pVsAverage": 0.5181,
+    "rating": 1.3118
+   },
+   {
     "team": "Iowa St.",
     "key": "iowa st",
     "confW": 0,
@@ -28322,15 +28331,6 @@
     "remaining": 17,
     "pVsAverage": 0.7366,
     "rating": 1.7435
-   },
-   {
-    "team": "Baylor",
-    "key": "baylor",
-    "confW": 0,
-    "confL": 1,
-    "remaining": 15,
-    "pVsAverage": 0.5181,
-    "rating": 1.3118
    },
    {
     "team": "UCF",
