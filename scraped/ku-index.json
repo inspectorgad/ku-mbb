@@ -225,7 +225,8 @@
   "2026-12-26": true,
   "2026-12-27": true,
   "2026-12-28": true,
-  "2026-12-29": true
+  "2026-12-29": true,
+  "2026-12-30": true
  },
  "games": {
   "6501504": {
@@ -11661,6 +11662,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652812": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Baylor",
+    "seo": "baylor",
+    "score": 112,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Mississippi Val.",
+    "seo": "mississippi-val",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652853": {
    "date": "2026-11-02",
    "season": "2026",
@@ -13106,6 +13129,28 @@
     "name": "Marist",
     "seo": "marist",
     "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6655252": {
+   "date": "2026-12-29",
+   "season": "2026",
+   "home": {
+    "name": "Cincinnati",
+    "seo": "cincinnati",
+    "score": 94,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Bethune-Cookman",
+    "seo": "bethune-cookman",
+    "score": 59,
     "winner": false,
     "rank": null,
     "inConference": false
