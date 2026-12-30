@@ -6894,6 +6894,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650059": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Nebraska",
+    "seo": "nebraska",
+    "score": 93,
+    "winner": true,
+    "rank": 20,
+    "inConference": false
+   },
+   "away": {
+    "name": "New Haven",
+    "seo": "new-haven",
+    "score": 53,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650061": {
    "date": "2026-11-08",
    "season": "2026",
@@ -25616,6 +25638,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652861": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Loyola Maryland",
+    "seo": "loyola-maryland",
+    "score": 70,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Boston U.",
+    "seo": "boston-u",
+    "score": 77,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652862": {
    "date": "2026-11-02",
    "season": "2026",
@@ -27266,6 +27310,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653000": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Notre Dame",
+    "seo": "notre-dame",
+    "score": 60,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Stanford",
+    "seo": "stanford",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653001": {
    "date": "2026-11-21",
    "season": "2026",
@@ -28228,6 +28294,28 @@
     "seo": "lesley",
     "score": 42,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653122": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Holy Cross",
+    "seo": "holy-cross",
+    "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Army West Point",
+    "seo": "army",
+    "score": 75,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
@@ -52852,6 +52940,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6655647": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Rice",
+    "seo": "rice",
+    "score": 60,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Temple",
+    "seo": "temple",
+    "score": 59,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6655670": {
    "date": "2026-11-02",
    "season": "2026",
@@ -58631,6 +58741,28 @@
     "name": "Viterbo",
     "seo": "viterbo",
     "score": 46,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6656261": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Western Ill.",
+    "seo": "western-ill",
+    "score": 104,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Culver-Stockton",
+    "seo": "culver-stockton",
+    "score": 76,
     "winner": false,
     "rank": null,
     "inConference": false
