@@ -227,7 +227,8 @@
   "2026-12-29": true,
   "2026-12-30": true,
   "2026-12-31": true,
-  "2027-01-01": true
+  "2027-01-01": true,
+  "2027-01-02": true
  },
  "games": {
   "6648870": {
@@ -20426,6 +20427,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652279": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Belmont",
+    "seo": "belmont",
+    "score": 78,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "UIC",
+    "seo": "ill-chicago",
+    "score": 66,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652296": {
    "date": "2026-11-03",
    "season": "2026",
@@ -28412,6 +28435,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653034": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Murray St.",
+    "seo": "murray-st",
+    "score": 88,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Drake",
+    "seo": "drake",
+    "score": 67,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653036": {
    "date": "2026-12-05",
    "season": "2026",
@@ -30716,6 +30761,28 @@
     "seo": "lynchburg",
     "score": 49,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6653318": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Longwood",
+    "seo": "longwood",
+    "score": 71,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Charleston So.",
+    "seo": "charleston-so",
+    "score": 75,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
@@ -37784,6 +37851,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6653978": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Rider",
+    "seo": "rider",
+    "score": 67,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Fairfield",
+    "seo": "fairfield",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6653989": {
    "date": "2026-11-02",
    "season": "2026",
@@ -40087,6 +40176,28 @@
     "name": "Bluefield Univ.",
     "seo": "bluefield-col",
     "score": 43,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6654204": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Radford",
+    "seo": "radford",
+    "score": 77,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Presbyterian",
+    "seo": "presbyterian",
+    "score": 69,
     "winner": false,
     "rank": null,
     "inConference": false
